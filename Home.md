@@ -80,7 +80,7 @@
     <tr>
       <td>Lino Santos</td>
       <td align="center">[l57846]</td>
-      <td><code>@[username2]</code></td>
+      <td><code>@Linux57846</code></td>
     </tr>
     <tr>
       <td>Afonso Claudino</td>
