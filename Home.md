@@ -73,18 +73,18 @@
   </thead>
   <tbody>
     <tr>
-      <td>[Nome do Elemento 1]</td>
-      <td align="center">[lXXXXX]</td>
+      <td>Marco Penetra</td>
+      <td align="center">[l58747]</td>
       <td><code>@[username1]</code></td>
     </tr>
     <tr>
-      <td>[Nome do Elemento 2]</td>
-      <td align="center">[lXXXXX]</td>
+      <td>Lino Santos</td>
+      <td align="center">[l57846]</td>
       <td><code>@[username2]</code></td>
     </tr>
     <tr>
-      <td>[Nome do Elemento 3 (se aplicável)]</td>
-      <td align="center">[lXXXXX]</td>
+      <td>Afonso Claudino</td>
+      <td align="center">[l54963]</td>
       <td><code>@[username3]</code></td>
     </tr>
   </tbody>
