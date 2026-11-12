@@ -85,7 +85,7 @@
     <tr>
       <td>Afonso Claudino</td>
       <td align="center">[l54963]</td>
-      <td><code>@[username3]</code></td>
+      <td><code>@AfonsoMiguelMoutinhoClaudino</code></td>
     </tr>
   </tbody>
 </table>
