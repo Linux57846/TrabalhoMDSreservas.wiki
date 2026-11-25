@@ -32,7 +32,7 @@
     <tr>
       <td><a href="Requisitos-de-Utilizador"><strong>1. Requisitos de Utilizador</strong></a></td>
       <td>Necessidades e funcionalidades esperadas pelos diferentes perfis (alunos, docentes, funcionários, gestores e administradores).</td>
-      <td align="center">🟡 Em curso</td>
+      <td align="center">🟡 A rever</td>
     </tr>
     <tr>
       <td><a href="Requisitos-de-Sistema"><strong>2. Requisitos de Sistema</strong></a></td>
@@ -57,7 +57,7 @@
     <tr>
       <td><a href="Relatorio-de-Trabalho"><strong>6. Relatório de Trabalho</strong></a></td>
       <td>Registo das decisões tomadas perante ambiguidades do enunciado e justificação dos requisitos e diagramas.</td>
-      <td align="center">🟡 Em curso</td>
+      <td align="center">🟡 A rever</td>
     </tr>
   </tbody>
 </table>
