@@ -1,6 +1,6 @@
 <h2>🔍 Análise de Ambiguidades e Decisões de Projeto</h2>
 <p>
-  A tabela seguinte identifica os pontos pouco claros, mal definidos ou em aberto no enunciado do sistema <strong>reservas@UÉvora</strong>, bem como a decisão adotada pela equipa para cada caso.
+  A tabela seguinte apresenta os excertos do enunciado do sistema <strong>reservas@UÉvora</strong> onde foram identificadas ambiguidades ou pontos em aberto, acompanhados da respetiva questão e da decisão adotada pela equipa.
 </p>
 
 <h3>1. Gestão de Espaços e Equipamentos</h3>
@@ -8,34 +8,34 @@
   <thead>
     <tr>
       <th align="left">ID</th>
-      <th align="left">Ambiguidade no Enunciado</th>
-      <th align="left">Questão em Aberto</th>
+      <th align="left">Excerto do Enunciado</th>
+      <th align="left">Ambiguidade / Questão em Aberto</th>
       <th align="left">Decisão Adotada</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><strong>AMB-01</strong></td>
-      <td>Remoção de espaços</td>
-      <td>O que acontece se um gestor remover um espaço que já tem reservas futuras ou histórico?</td>
+      <td><em>"O sistema deve permitir aos gestores criar, editar e remover espaços..."</em></td>
+      <td><strong>Remoção de espaços:</strong> O que acontece se um gestor remover um espaço que já tem reservas futuras ou histórico?</td>
       <td></td>
     </tr>
     <tr>
       <td><strong>AMB-02</strong></td>
-      <td>Gestão de equipamento por quantidade vs. unidade</td>
-      <td>O enunciado pede a <em>quantidade existente</em> por tipo, mas na devolução pede o <em>estado e eventuais danos</em>. Como controlar unidades danificadas?</td>
+      <td><em>"Para cada tipo de equipamento deve ser indicada a quantidade existente."</em> / <em>"Na devolução, deve ser possível registar o estado do equipamento e eventuais danos."</em></td>
+      <td><strong>Quantidade vs. unidade:</strong> Como controlar unidades individuais danificadas se o registo inicial é feito apenas por quantidade total do tipo de equipamento?</td>
       <td></td>
     </tr>
     <tr>
       <td><strong>AMB-03</strong></td>
-      <td>Tutela dos equipamentos</td>
-      <td>Os espaços pertencem a um departamento/serviço, mas o enunciado não indica a quem pertencem os equipamentos nem quem os cria/edita.</td>
+      <td><em>"Cada espaço pertence a um departamento ou serviço, que é responsável pela sua gestão. Para além dos espaços, o sistema deve também gerir equipamento que pode ser requisitado..."</em></td>
+      <td><strong>Tutela dos equipamentos:</strong> A que departamento/serviço pertencem os equipamentos e quem é responsável por os criar, editar e aprovar?</td>
       <td></td>
     </tr>
     <tr>
       <td><strong>AMB-04</strong></td>
-      <td>Pesquisa de equipamento</td>
-      <td>A pesquisa menciona apenas espaços com filtro por equipamento existente (fixo). Como pesquisar disponibilidade de equipamento requisitável?</td>
+      <td><em>"Os utilizadores devem conseguir pesquisar espaços disponíveis num determinado dia e hora, podendo filtrar por edifício, tipo de espaço, lotação mínima e equipamento existente."</em></td>
+      <td><strong>Pesquisa de equipamento:</strong> O enunciado apenas menciona pesquisa de espaços; como pesquisar a disponibilidade de equipamento requisitável?</td>
       <td></td>
     </tr>
   </tbody>
@@ -46,34 +46,34 @@
   <thead>
     <tr>
       <th align="left">ID</th>
-      <th align="left">Ambiguidade no Enunciado</th>
-      <th align="left">Questão em Aberto</th>
+      <th align="left">Excerto do Enunciado</th>
+      <th align="left">Ambiguidade / Questão em Aberto</th>
       <th align="left">Decisão Adotada</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><strong>AMB-05</strong></td>
-      <td>Reservas recorrentes</td>
-      <td>Apenas é dado o exemplo "todas as semanas". Que periodicidades existem, qual o limite máximo e o que fazer se uma das datas tiver conflito?</td>
+      <td><em>"Deve também ser possível fazer reservas recorrentes, por exemplo todas as semanas no mesmo dia e hora, até uma determinada data."</em></td>
+      <td><strong>Reservas recorrentes:</strong> Que periodicidades são suportadas, qual o limite máximo e como agir se uma das datas tiver conflito?</td>
       <td></td>
     </tr>
     <tr>
       <td><strong>AMB-06</strong></td>
-      <td>Validação da lotação</td>
-      <td>O utilizador indica o <em>número previsto de participantes</em>, mas não é referido se pode exceder a lotação máxima do espaço.</td>
+      <td><em>"...indicando a data, a hora de início e de fim, a finalidade da reserva e o número previsto de participantes."</em></td>
+      <td><strong>Validação da lotação:</strong> O sistema impede a reserva caso o número previsto de participantes exceda a lotação máxima do espaço?</td>
       <td></td>
     </tr>
     <tr>
       <td><strong>AMB-07</strong></td>
-      <td>Restrições dos alunos</td>
-      <td>"Apenas podem reservar alguns espaços e têm um limite de horas por semana." Quais os critérios de acesso aos espaços e qual o limite semanal exato?</td>
+      <td><em>"Os alunos apenas podem reservar alguns espaços e têm um limite de horas de reserva por semana."</em></td>
+      <td><strong>Restrições dos alunos:</strong> Qual o critério que define os espaços acessíveis a alunos, qual o limite semanal de horas e se podem requisitar equipamento?</td>
       <td></td>
     </tr>
     <tr>
       <td><strong>AMB-08</strong></td>
-      <td>Equipamento isolado vs. associado</td>
-      <td>Não é definido se a requisição isolada de equipamento precisa sempre de aprovação ou se acompanha a aprovação automática de salas de reuniões.</td>
+      <td><em>"O equipamento pode ser requisitado de forma isolada ou associado à reserva de um espaço."</em> / <em>"As reservas feitas por docentes e funcionários em salas de reuniões são aprovadas automaticamente..."</em></td>
+      <td><strong>Equipamento isolado vs. associado:</strong> A requisição isolada de equipamento requer sempre aprovação? E quando associado a uma reserva automática de sala de reuniões?</td>
       <td></td>
     </tr>
   </tbody>
@@ -84,34 +84,34 @@
   <thead>
     <tr>
       <th align="left">ID</th>
-      <th align="left">Ambiguidade no Enunciado</th>
-      <th align="left">Questão em Aberto</th>
+      <th align="left">Excerto do Enunciado</th>
+      <th align="left">Ambiguidade / Questão em Aberto</th>
       <th align="left">Decisão Adotada</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><strong>AMB-09</strong></td>
-      <td>Pedidos pendentes sobrepostos</td>
-      <td>Não podem existir duas reservas aprovadas sobrepostas, mas podem existir vários pedidos <em>pendentes</em> para o mesmo horário?</td>
+      <td><em>"Não podem existir duas reservas aprovadas para o mesmo espaço em períodos sobrepostos."</em></td>
+      <td><strong>Pedidos pendentes sobrepostos:</strong> Podem coexistir vários pedidos <em>pendentes</em> para o mesmo horário até um ser aprovado?</td>
       <td></td>
     </tr>
     <tr>
       <td><strong>AMB-10</strong></td>
-      <td>Prioridade de atividades letivas</td>
-      <td>"As atividades letivas têm prioridade sobre as restantes reservas." Como atua o sistema na prática quando já existe outra reserva?</td>
+      <td><em>"As atividades letivas têm prioridade sobre as restantes reservas."</em></td>
+      <td><strong>Prioridade de atividades letivas:</strong> Como atua o sistema na prática quando é pedida uma atividade letiva para um horário já ocupado por outra reserva?</td>
       <td></td>
     </tr>
     <tr>
       <td><strong>AMB-11</strong></td>
-      <td>Registo e autenticação de utilizadores</td>
-      <td>O administrador regista e associa gestores aos departamentos, mas não é referido quem cria departamentos nem como entram alunos, docentes e funcionários.</td>
+      <td><em>"Existem diferentes tipos de utilizadores, nomeadamente alunos, docentes, funcionários e gestores."</em> / <em>"Os administradores do sistema são responsáveis por registar os gestores e por associá-los aos respetivos departamentos."</em></td>
+      <td><strong>Registo e autenticação de utilizadores:</strong> Quem cria os departamentos e como são registados/autenticados os restantes utilizadores (alunos, docentes e funcionários)?</td>
       <td></td>
     </tr>
     <tr>
       <td><strong>AMB-12</strong></td>
-      <td>Gestor a fazer reservas</td>
-      <td>Um gestor pode também efetuar reservas em nome próprio (como docente/funcionário)?</td>
+      <td><em>"As reservas feitas por docentes e funcionários em salas de reuniões são aprovadas automaticamente, desde que o espaço esteja disponível. As restantes reservas devem ser aprovadas pelo gestor..."</em></td>
+      <td><strong>Gestor a fazer reservas:</strong> Um gestor pode também efetuar reservas em nome próprio (como docente ou funcionário)?</td>
       <td></td>
     </tr>
   </tbody>
@@ -122,53 +122,54 @@
   <thead>
     <tr>
       <th align="left">ID</th>
-      <th align="left">Ambiguidade no Enunciado</th>
-      <th align="left">Questão em Aberto</th>
+      <th align="left">Excerto do Enunciado</th>
+      <th align="left">Ambiguidade / Questão em Aberto</th>
       <th align="left">Decisão Adotada</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td><strong>AMB-13</strong></td>
-      <td>Prazo de cancelamento</td>
-      <td>"Até um determinado período antes do início." Qual é o prazo mínimo exigido?</td>
+      <td><em>"Os utilizadores podem cancelar as suas reservas até um determinado período antes do início."</em></td>
+      <td><strong>Prazo de cancelamento:</strong> Qual é a antecedência mínima exigida para que o utilizador possa cancelar uma reserva?</td>
       <td></td>
     </tr>
     <tr>
       <td><strong>AMB-14</strong></td>
-      <td>Janela de confirmação (<em>check-in</em>)</td>
-      <td>"No início de cada reserva, o utilizador deve confirmar..." Qual é a tolerância de tempo antes de ser marcada não comparência?</td>
+      <td><em>"No início de cada reserva, o utilizador deve confirmar a utilização do espaço. As reservas que não sejam confirmadas são libertadas de forma automática e ficam registadas como não comparência."</em></td>
+      <td><strong>Janela de confirmação (<em>check-in</em>):</strong> Qual é a janela temporal de tolerância para confirmar a utilização antes de ser registada não comparência?</td>
       <td></td>
     </tr>
     <tr>
       <td><strong>AMB-15</strong></td>
-      <td>Penalização por não comparências</td>
-      <td>"Várias não comparências" e "impedidos durante algum tempo". Quais os limites exatos de faltas e duração do bloqueio?</td>
+      <td><em>"Utilizadores com várias não comparências ficam impedidos de fazer novas reservas durante algum tempo."</em></td>
+      <td><strong>Penalização por não comparências:</strong> Quantas não comparências desencadeiam o bloqueio, em que janela temporal e qual a duração da penalização?</td>
       <td></td>
     </tr>
     <tr>
       <td><strong>AMB-16</strong></td>
-      <td>Levantamento e devolução de equipamento</td>
-      <td>Quem regista estes eventos no sistema? O bloqueio por devolução fora de prazo afeta também a reserva de espaços?</td>
+      <td><em>"No caso do equipamento, deve ser registado o levantamento e a devolução. (...) Os utilizadores com equipamento por devolver fora do prazo não podem fazer novas requisições."</em></td>
+      <td><strong>Levantamento e devolução de equipamento:</strong> Quem regista estes eventos no sistema? O bloqueio por atraso impede também a reserva de espaços?</td>
       <td></td>
     </tr>
     <tr>
       <td><strong>AMB-17</strong></td>
-      <td>Tratamento de reservas em manutenção</td>
-      <td>"As reservas já existentes nesse período devem ser tratadas e os utilizadores afetados notificados." Que ação concreta é aplicada às reservas afetadas?</td>
+      <td><em>"Os gestores devem conseguir marcar um espaço ou equipamento como indisponível durante um período, por exemplo para manutenção ou obras. As reservas já existentes nesse período devem ser tratadas e os utilizadores afetados notificados."</em></td>
+      <td><strong>Tratamento de reservas em manutenção:</strong> Que ação concreta ("tratadas") é aplicada às reservas já existentes quando surge um período de indisponibilidade?</td>
       <td></td>
     </tr>
     <tr>
       <td><strong>AMB-18</strong></td>
-      <td>Mecanismo de notificações</td>
-      <td>Tratando-se de um sistema de <em>backend</em>, como são geridas e enviadas as notificações aos utilizadores?</td>
+      <td><em>"Pretende-se criar um sistema de backend..."</em> / <em>"...e os utilizadores afetados notificados."</em></td>
+      <td><strong>Mecanismo de notificações:</strong> Sendo um sistema de <em>backend</em>, como são armazenadas e enviadas as notificações aos utilizadores?</td>
       <td></td>
     </tr>
     <tr>
       <td><strong>AMB-19</strong></td>
-      <td>Cálculo da taxa de ocupação</td>
-      <td>Qual é a fórmula exata utilizada para calcular a taxa de ocupação de cada espaço?</td>
+      <td><em>"Os gestores devem conseguir listar todas as reservas dos espaços pelos quais são responsáveis, bem como consultar o histórico e a taxa de ocupação de cada espaço."</em></td>
+      <td><strong>Cálculo da taxa de ocupação:</strong> Qual é a fórmula exata utilizada para calcular a taxa de ocupação de um espaço num determinado período?</td>
       <td></td>
     </tr>
   </tbody>
 </table>
+```[cite: 1, 2]
