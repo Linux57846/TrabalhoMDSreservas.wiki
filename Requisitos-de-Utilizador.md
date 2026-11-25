@@ -172,10 +172,5 @@
     </tr>
   </tbody>
 </table>
-```[cite: 1, 2]
 
----
 
-### Dica rápida antes de colares na Wiki:
-* Se na discussão em grupo decidirem incluir um requisito para o **Administrador configurar parâmetros globais** (como o limite de horas dos alunos em `AMB-07`, o tempo de tolerância de *check-in* em `AMB-14` ou os dias de bloqueio por faltas em `AMB-15`), basta adicionares um **`RU22`** na secção 5.
-* Assim que fecharem a coluna **Decisão Adotada** das ambiguidades, estes `RU01`–`RU21` servem de base direta para desdobrarmos a página seguinte (**2. Requisitos de Sistema** — Funcionais e Não Funcionais). Queres avançar já para aí ou preferes rever algum `RU` primeiro?
