@@ -74,17 +74,17 @@
   <tbody>
     <tr>
       <td>Marco Penetra</td>
-      <td align="center">[l58747]</td>
-      <td><code>@[Marco_Penetra]</code></td>
+      <td align="center">l58747</td>
+      <td><code>@Marco_Penetra</code></td>
     </tr>
     <tr>
       <td>Lino Santos</td>
-      <td align="center">[l57846]</td>
+      <td align="center">l57846</td>
       <td><code>@Linux57846</code></td>
     </tr>
     <tr>
       <td>Afonso Claudino</td>
-      <td align="center">[l54963]</td>
+      <td align="center">l54963</td>
       <td><code>@AfonsoMiguelMoutinhoClaudino</code></td>
     </tr>
   </tbody>
