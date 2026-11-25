@@ -37,7 +37,7 @@
     <tr>
       <td><a href="Requisitos-de-Sistema"><strong>2. Requisitos de Sistema</strong></a></td>
       <td>Especificação detalhada dos requisitos funcionais e não funcionais do <em>backend</em>.</td>
-      <td align="center">⚪ Pendente</td>
+      <td align="center">🟡 Pendente</td>
     </tr>
     <tr>
       <td><a href="Diagrama-de-Use-Cases"><strong>3. Diagrama de Use Cases</strong></a></td>
