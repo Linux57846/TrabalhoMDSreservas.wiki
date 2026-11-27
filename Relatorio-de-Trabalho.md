@@ -2,7 +2,7 @@
 <p>
   A tabela seguinte apresenta os excertos do enunciado do sistema <strong>reservas@UÉvora</strong> onde foram identificadas ambiguidades ou pontos em aberto, acompanhados da respetiva questão e da decisão adotada pela equipa.
   Foi deixada espaços em vazio na tabela para discussão e decisão com colegas.
-
+  No contexto deste trabalho de MDS, uma ambiguidade ocorre sempre que um enunciado escrito em linguagem natural admite mais do que uma interpretação válida, ou deixa regras de negócio incompletas ou omissas, impedindo que o sistema seja implementado de forma inequívoca sem que o engenheiro de software tome uma decisão.
 </p>
 
 <h3>1. Gestão de Espaços e Equipamentos</h3>
