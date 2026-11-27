@@ -1,6 +1,8 @@
 <h2>🔍 Análise de Ambiguidades e Decisões de Projeto</h2>
 <p>
   A tabela seguinte apresenta os excertos do enunciado do sistema <strong>reservas@UÉvora</strong> onde foram identificadas ambiguidades ou pontos em aberto, acompanhados da respetiva questão e da decisão adotada pela equipa.
+  Foi deixada espaços em vazio na tabela para discussão e decisão com colegas.
+
 </p>
 
 <h3>1. Gestão de Espaços e Equipamentos</h3>
@@ -172,4 +174,3 @@
     </tr>
   </tbody>
 </table>
-```[cite: 1, 2]
