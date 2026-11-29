@@ -28,3 +28,19 @@ Os atores representam os diferentes tipos de utilizadores que interagem com o si
 | UC04 | Efetuar reserva de espaço | Permite solicitar a reserva de um espaço. |
 | UC05 | Efetuar reserva recorrente | Permite solicitar reservas repetidas até uma determinada data. |
 | UC06 | Requisitar equipamento | Permite solicitar equipamentos de forma independente ou associados a uma reserva. |
+| UC07 | Cancelar reserva | Permite cancelar uma reserva própria, desde que sejam respeitados os prazos definidos. |
+| UC08 | Cancelar requisição | Permite cancelar uma requisição de equipamento própria, respeitando as condições estabelecidas. |
+| UC09 | Confirmar utilização do espaço (Check-in) | Permite confirmar a presença do utilizador no espaço reservado, evitando que a reserva seja libertada automaticamente por falta de comparência. |
+| UC010 | Consultar reservas e requisições | Permite consultar as reservas e requisições efetuadas, incluindo o respetivo estado e histórico. |
+| UC011 | Classificar reserva como atividade letiva | Permite ao docente identificar uma reserva como atividade letiva, dando-lhe prioridade sobre outras reservas, de acordo com as regras do sistema. |
+| UC012 | Gerir espaços | Permite ao gestor criar, consultar, alterar e desativar espaços pertencentes ao departamento ou serviço sob a sua responsabilidade. |
+| UC013 | Gerir equipamentos | Permite ao gestor registar, consultar e atualizar os equipamentos disponíveis, incluindo os respetivos tipos e quantidades. |
+| UC014 | Aprovar pedido | Permite ao gestor aprovar pedidos de reserva ou requisição de equipamentos que estejam pendentes e sejam da sua responsabilidade. |
+| UC015 | Rejeitar pedido | Permite ao gestor rejeitar pedidos pendentes, sendo obrigatório indicar o motivo da rejeição. |
+| UC016 | Registar levantamento de equipamento | Permite ao gestor registar a entrega do equipamento requisitado ao utilizador. |
+| UC017 | Registar devolução de equipamento | Permite ao gestor registar a devolução do equipamento, indicando o seu estado de conservação e eventuais danos. |
+| UC018 | Gerir períodos de indisponibilidade | Permite ao gestor indicar períodos em que determinados espaços ou equipamentos não podem ser utilizados, por exemplo, devido a manutenção. |
+| UC019 | Consultar reservas dos recursos geridos | Permite ao gestor consultar as reservas e requisições associadas aos recursos sob a sua responsabilidade. |
+| UC020 | Consultar histórico e taxa de ocupação | Permite ao gestor consultar o histórico de utilização dos espaços e analisar a respetiva taxa de ocupação. |
+| UC021 | Gerir departamentos e serviços | Permite ao administrador criar, consultar, alterar e gerir os departamentos e serviços da universidade. |
+| UC022 | Registar e associar gestores | Permite ao administrador registar contas de gestores e associá-las aos departamentos ou serviços correspondentes. |
