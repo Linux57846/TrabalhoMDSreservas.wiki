@@ -6,7 +6,7 @@ O diagrama apresenta as funcionalidades disponiveis para cada perfil, incluindo 
 
 <img width="610" height="2039" alt="use cases" src="https://github.com/user-attachments/assets/9f4ed964-0fb3-4437-b167-e70fef357c38" />
 
-## Descricao dos atores
+## Descrição dos atores
 
 Os atores representam os diferentes tipos de utilizadores que interagem com o sistema. Cada ator tem permissoes e responsabilidades especificas.
 | Ator | Descrição |
@@ -17,3 +17,14 @@ Os atores representam os diferentes tipos de utilizadores que interagem com o si
 | Funcionário | Pode utilizar as funcionalidades gerais e reservar salas de reunião com aprovação automática, se estiverem disponíveis. |
 | Gestor | Pode utilizar as funcionalidades gerais e gerir os espaços e equipamentos sob a sua responsabilidade, incluindo a aprovação e rejeição de pedidos. |
 | Administrador | Pode gerir departamentos e serviços, registar gestores e associá-los aos respetivos departamentos ou serviços. |
+
+## Descrição das funcioalidades
+
+| ID | Funcionalidade | Descrição |
+|---|---|---|
+| UC01 | Autenticar utilizador | Permite ao utilizador iniciar sessão no sistema. |
+| UC02 | Pesquisar espaços disponíveis | Permite pesquisar espaços através de filtros como data, horário, edifício e capacidade. |
+| UC03 | Pesquisar equipamentos disponíveis | Permite consultar a disponibilidade de equipamentos. |
+| UC04 | Efetuar reserva de espaço | Permite solicitar a reserva de um espaço. |
+| UC05 | Efetuar reserva recorrente | Permite solicitar reservas repetidas até uma determinada data. |
+| UC06 | Requisitar equipamento | Permite solicitar equipamentos de forma independente ou associados a uma reserva. |
