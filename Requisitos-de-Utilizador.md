@@ -15,28 +15,28 @@
   <tbody>
     <tr>
       <td><strong>RU01</strong></td>
-      <td>REGISTRO E AUTENTIFICAÇÃO. 
+      <td>REGISTRO E AUTENTIFICAÇÃO - 
 O utilizador (aluno, docente ou funcionário) deve poder registar-se com o seu email institucional e respetivo perfil, e autenticar-se através de email e palavra-passe para aceder às funcionalidades permitidas.</td>
       <td align="center"><code>AMB-11</code>, <code>AMB-12</code></td>
     </tr>
     <tr>
       <td><strong>RU02</strong></td>
-      <td>PESQUISA DE ESPAÇOS COM FILTRO. O utilizador deve poder pesquisar espaços ativos e disponíveis num determinado dia e intervalo horário, aplicando filtros por edifício, tipo de espaço, lotação mínima e equipamento fixo existente.</td>
+      <td>PESQUISA DE ESPAÇOS COM FILTRO - O utilizador deve poder pesquisar espaços ativos e disponíveis num determinado dia e intervalo horário, aplicando filtros por edifício, tipo de espaço, lotação mínima e equipamento fixo existente.</td>
       <td align="center"><code>AMB-01</code></td>
     </tr>
     <tr>
       <td><strong>RU03</strong></td>
-      <td>O utilizador deve poder pesquisar a disponibilidade de equipamentos requisitáveis num determinado dia e intervalo horário, de forma análoga à pesquisa de espaços.</td>
+      <td>PESQUISA DE EQUIPAMENTOS - O utilizador deve poder pesquisar a disponibilidade de equipamentos requisitáveis num determinado dia e intervalo horário, de forma análoga à pesquisa de espaços.</td>
       <td align="center"><code>AMB-04</code></td>
     </tr>
     <tr>
       <td><strong>RU04</strong></td>
-      <td>O utilizador deve poder submeter pedidos de reserva pontuais para um espaço, indicando data, hora de início e de fim, finalidade e número previsto de participantes (que não pode exceder a lotação máxima do espaço), podendo submeter pedidos mesmo existindo outros pedidos pendentes para o mesmo horário.</td>
+      <td>REGRAS DOS PEDIDOS 1 - O utilizador deve poder submeter pedidos de reserva pontuais para um espaço, indicando data, hora de início e de fim, finalidade e número previsto de participantes (que não pode exceder a lotação máxima do espaço), podendo submeter pedidos mesmo existindo outros pedidos pendentes para o mesmo horário.</td>
       <td align="center"><code>AMB-06</code>, <code>AMB-09</code></td>
     </tr>
     <tr>
       <td><strong>RU05</strong></td>
-      <td>O utilizador deve poder submeter pedidos de reserva recorrentes semanais até uma data limite, sendo criada uma reserva individual para cada ocorrência livre e rejeitadas apenas as ocorrências em conflito, prevalecendo os exames no final do semestre.</td>
+      <td>regras de pedidos 2 - O utilizador deve poder submeter pedidos de reserva recorrentes semanais até uma data limite, sendo criada uma reserva individual para cada ocorrência livre e rejeitadas apenas as ocorrências em conflito, prevalecendo os exames no final do semestre.</td>
       <td align="center"><code>AMB-05</code></td>
     </tr>
     <tr>
