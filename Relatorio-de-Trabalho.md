@@ -146,19 +146,19 @@
       <td><strong>AMB-15</strong></td>
       <td><em>"Utilizadores com várias não comparências ficam impedidos de fazer novas reservas durante algum tempo."</em></td>
       <td><strong>Penalização por não comparências:</strong> Quantas não comparências desencadeiam o bloqueio, em que janela temporal e qual a duração da penalização?</td>
-      <td>duas não comparências consecutivas nao justificas, bloqueiam novas reservas durante 30 dias, e novas não comparência nao justificadas duplicam esse tempo.</td>
+      <td>duas não comparências consecutivas nao justificadas, bloqueiam novas reservas durante 30 dias, e novas não comparência não justificadas duplicam esse tempo.</td>
     </tr>
     <tr>
       <td><strong>AMB-16</strong></td>
       <td><em>"No caso do equipamento, deve ser registado o levantamento e a devolução. (...) Os utilizadores com equipamento por devolver fora do prazo não podem fazer novas requisições."</em></td>
       <td><strong>Levantamento e devolução de equipamento:</strong> Quem regista estes eventos no sistema? O bloqueio por atraso impede também a reserva de espaços?</td>
-      <td>O levantamento e a devolução são registados por um gestor do departamento titular do equipamento. O bloqueio por atraso impede novas requisições de equipamento, mas não a reserva de espaços.</td>
+      <td>O levantamento e a devolução são registados por um gestor do departamento titular do equipamento. O bloqueio por atraso impede novas requisições de equipamento por 30 dias, mas não a reserva de espaços.</td>
     </tr>
     <tr>
       <td><strong>AMB-17</strong></td>
       <td><em>"Os gestores devem conseguir marcar um espaço ou equipamento como indisponível durante um período, por exemplo para manutenção ou obras. As reservas já existentes nesse período devem ser tratadas e os utilizadores afetados notificados."</em></td>
       <td><strong>Tratamento de reservas em manutenção:</strong> Que ação concreta ("tratadas") é aplicada às reservas já existentes quando surge um período de indisponibilidade?</td>
-      <td></td>
+      <td>As reservas ou requisições afetadas passam a Canceladas (motivo "indisponibilidade") e os utilizadores são notificados. Sem realocação automática.</td>
     </tr>
     <tr>
       <td><strong>AMB-18</strong></td>
