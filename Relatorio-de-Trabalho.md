@@ -70,13 +70,13 @@
       <td><strong>AMB-07</strong></td>
       <td><em>"Os alunos apenas podem reservar alguns espaços e têm um limite de horas de reserva por semana."</em></td>
       <td><strong>Restrições dos alunos:</strong> Qual o critério que define os espaços acessíveis a alunos, qual o limite semanal de horas e se podem requisitar equipamento?</td>
-      <td>Cada espaço tem o atributo reservavelPorAlunos, definido pelo gestor. Limite de 4 horas/semana por aluno (parametrizável). Alunos só requisitam equipamento associado a uma reserva de espaço. As reservas de alunos exigem sempre aprovação do gestor.</td>
+      <td>Alunos só requisitam equipamento associado a uma reserva de espaço. As reservas de alunos exigem sempre aprovação do gestor.A</td>
     </tr>
     <tr>
       <td><strong>AMB-08</strong></td>
       <td><em>"O equipamento pode ser requisitado de forma isolada ou associado à reserva de um espaço."</em> / <em>"As reservas feitas por docentes e funcionários em salas de reuniões são aprovadas automaticamente..."</em></td>
       <td><strong>Equipamento isolado vs. associado:</strong> A requisição isolada de equipamento requer sempre aprovação? E quando associado a uma reserva automática de sala de reuniões?</td>
-      <td>Alunos só requisitam equipamento associado a uma reserva de espaço. As reservas de alunos exigem sempre aprovação do gestor.</td>
+      <td>Requisição isolada: sempre aprovada pelo gestor do departamento do equipamento. Requisição associada a uma reserva aprovada automaticamente: aprovada automaticamente se houver unidades disponíveis. Associada a uma reserva pendente: segue o estado da reserva.</td>
     </tr>
   </tbody>
 </table>
