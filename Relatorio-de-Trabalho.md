@@ -102,19 +102,19 @@
       <td><strong>AMB-10</strong></td>
       <td><em>"As atividades letivas têm prioridade sobre as restantes reservas."</em></td>
       <td><strong>Prioridade de atividades letivas:</strong> Como atua o sistema na prática quando é pedida uma atividade letiva para um horário já ocupado por outra reserva?</td>
-      <td>Uma reserva de atividade letiva (feita por docentes, aprovada pelo gestor) que colide com reservas não letivas cancela-as automaticamente/</td>
+      <td>Uma reserva de atividade letiva (feita por docentes, aprovada pelo gestor) que colide com reservas não letivas cancela-as automaticamente.</td>
     </tr>
     <tr>
       <td><strong>AMB-11</strong></td>
       <td><em>"Existem diferentes tipos de utilizadores, nomeadamente alunos, docentes, funcionários e gestores."</em> / <em>"Os administradores do sistema são responsáveis por registar os gestores e por associá-los aos respetivos departamentos."</em></td>
       <td><strong>Registo e autenticação de utilizadores:</strong> Quem cria os departamentos e como são registados/autenticados os restantes utilizadores (alunos, docentes e funcionários)?</td>
-      <td></td>
+      <td>Os administradores criam os departamentos e registam os gestores (associando-os aos departamentos). Alunos, docentes e funcionários registam-se com email institucional e perfil; autenticação por email e palavra-passe.</td>
     </tr>
     <tr>
       <td><strong>AMB-12</strong></td>
       <td><em>"As reservas feitas por docentes e funcionários em salas de reuniões são aprovadas automaticamente, desde que o espaço esteja disponível. As restantes reservas devem ser aprovadas pelo gestor..."</em></td>
       <td><strong>Gestor a fazer reservas:</strong> Um gestor pode também efetuar reservas em nome próprio (como docente ou funcionário)?</td>
-      <td></td>
+      <td>Sim, o gestor tem também as permissões de docente/funcionário. Reservas em salas de reuniões seguem a regra automática; nas restantes, se o espaço for do seu departamento, a aprovação é automática; caso contrário, aprova o gestor responsável.</td>
     </tr>
   </tbody>
 </table>
