@@ -140,13 +140,13 @@
       <td><strong>AMB-14</strong></td>
       <td><em>"No início de cada reserva, o utilizador deve confirmar a utilização do espaço. As reservas que não sejam confirmadas são libertadas de forma automática e ficam registadas como não comparência."</em></td>
       <td><strong>Janela de confirmação (<em>check-in</em>):</strong> Qual é a janela temporal de tolerância para confirmar a utilização antes de ser registada não comparência?</td>
-      <td>Confirmação possível de 15 min antes do início. Passada a janela, a reserva é libertada e registada como-- Não comparência.</td>
+      <td>Confirmação possível de 45 min antes do início. Passada a janela, a reserva é libertada e registada como-- Não comparência.</td>
     </tr>
     <tr>
       <td><strong>AMB-15</strong></td>
       <td><em>"Utilizadores com várias não comparências ficam impedidos de fazer novas reservas durante algum tempo."</em></td>
       <td><strong>Penalização por não comparências:</strong> Quantas não comparências desencadeiam o bloqueio, em que janela temporal e qual a duração da penalização?</td>
-      <td>tres não comparências consecutivas em 30 dias bloqueiam novas reservas durante 15 dias.</td>
+      <td>duas não comparências consecutivas nao justificas, bloqueiam novas reservas durante 30 dias, e novas não comparência nao justificadas duplicam esse tempo.</td>
     </tr>
     <tr>
       <td><strong>AMB-16</strong></td>
