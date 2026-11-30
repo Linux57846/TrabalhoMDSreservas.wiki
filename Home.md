@@ -52,7 +52,7 @@
     <tr>
       <td><a href="Diagrama-de-Classes"><strong>5. Diagrama de Classes</strong></a></td>
       <td>Modelo conceptual com as entidades do domínio, atributos, operações e associações.</td>
-      <td align="center">⚪ Pendente</td>
+      <td align="center">🟡 a analisar</td>
     </tr>
     <tr>
       <td><a href="Relatorio-de-Trabalho"><strong>6. Relatório de Trabalho</strong></a></td>
