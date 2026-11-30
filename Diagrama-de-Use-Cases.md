@@ -4,7 +4,7 @@ O diagrama de Use Cases representa as principais funcionalidade do sistema reser
 
 O diagrama apresenta as funcionalidades disponiveis para cada perfil, incluindo a pesquisa e reserva de espaços, requisição de equipamentos, gestao de recursos, aprovação de pedidos e administração do sistema.
 
-<img width="1812" height="932" alt="image" src="https://github.com/user-attachments/assets/03797330-c400-4cea-8ad3-308d85d84818" />
+<img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/03797330-c400-4cea-8ad3-308d85d84818" />
 
 
 ## Descrição dos atores
