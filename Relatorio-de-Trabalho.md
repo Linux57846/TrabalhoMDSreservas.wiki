@@ -58,7 +58,7 @@
       <td><strong>AMB-05</strong></td>
       <td><em>"Deve também ser possível fazer reservas recorrentes, por exemplo todas as semanas no mesmo dia e hora, até uma determinada data."</em></td>
       <td><strong>Reservas recorrentes:</strong> Que periodicidades são suportadas, qual o limite máximo e como agir se uma das datas tiver conflito?</td>
-      <td>Apenas periodicidade semanal (mesmo dia e hora), até uma data limite não superior a 26 semanas. Cada ocorrência é uma reserva individual ligada a uma SerieRecorrente. Ocorrências em conflito são rejeitadas e reportadas ao utilizador; as restantes são criadas.</td>
+      <td> Cada ocorrência é uma reserva individual semanal. Ocorrências em conflito são rejeitadas; as restantes são criadas.no fim do semestre os exames prevalecem nas resevas.</td>
     </tr>
     <tr>
       <td><strong>AMB-06</strong></td>
@@ -70,13 +70,13 @@
       <td><strong>AMB-07</strong></td>
       <td><em>"Os alunos apenas podem reservar alguns espaços e têm um limite de horas de reserva por semana."</em></td>
       <td><strong>Restrições dos alunos:</strong> Qual o critério que define os espaços acessíveis a alunos, qual o limite semanal de horas e se podem requisitar equipamento?</td>
-      <td></td>
+      <td>Cada espaço tem o atributo reservavelPorAlunos, definido pelo gestor. Limite de 4 horas/semana por aluno (parametrizável). Alunos só requisitam equipamento associado a uma reserva de espaço. As reservas de alunos exigem sempre aprovação do gestor.</td>
     </tr>
     <tr>
       <td><strong>AMB-08</strong></td>
       <td><em>"O equipamento pode ser requisitado de forma isolada ou associado à reserva de um espaço."</em> / <em>"As reservas feitas por docentes e funcionários em salas de reuniões são aprovadas automaticamente..."</em></td>
       <td><strong>Equipamento isolado vs. associado:</strong> A requisição isolada de equipamento requer sempre aprovação? E quando associado a uma reserva automática de sala de reuniões?</td>
-      <td></td>
+      <td>Alunos só requisitam equipamento associado a uma reserva de espaço. As reservas de alunos exigem sempre aprovação do gestor.</td>
     </tr>
   </tbody>
 </table>
