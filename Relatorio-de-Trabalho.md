@@ -32,13 +32,13 @@
       <td><strong>AMB-03</strong></td>
       <td><em>"Cada espaço pertence a um departamento ou serviço, que é responsável pela sua gestão. Para além dos espaços, o sistema deve também gerir equipamento que pode ser requisitado..."</em></td>
       <td><strong>Tutela dos equipamentos:</strong> A que departamento/serviço pertencem os equipamentos e quem é responsável por os criar, editar e aprovar?</td>
-      <td>Cada tipo de equipamento pertence a um departamento ouserviço. Os gestores desse departamento criam, editam e aprovam as requisições.</td>
+      <td>Cada tipo de equipamento pertence a um departamento ou serviço. Os gestores desse departamento criam, editam e aprovam as requisições.</td>
     </tr>
     <tr>
       <td><strong>AMB-04</strong></td>
       <td><em>"Os utilizadores devem conseguir pesquisar espaços disponíveis num determinado dia e hora, podendo filtrar por edifício, tipo de espaço, lotação mínima e equipamento existente."</em></td>
       <td><strong>Pesquisa de equipamento:</strong> O enunciado apenas menciona pesquisa de espaços; como pesquisar a disponibilidade de equipamento requisitável?</td>
-      <td></td>
+      <td>Permiter tambem pesquisar equipammento disponivel da mesma forma que a requisao dos espacos.</td>
     </tr>
   </tbody>
 </table>
@@ -58,13 +58,13 @@
       <td><strong>AMB-05</strong></td>
       <td><em>"Deve também ser possível fazer reservas recorrentes, por exemplo todas as semanas no mesmo dia e hora, até uma determinada data."</em></td>
       <td><strong>Reservas recorrentes:</strong> Que periodicidades são suportadas, qual o limite máximo e como agir se uma das datas tiver conflito?</td>
-      <td></td>
+      <td>Apenas periodicidade semanal (mesmo dia e hora), até uma data limite não superior a 26 semanas. Cada ocorrência é uma reserva individual ligada a uma SerieRecorrente. Ocorrências em conflito são rejeitadas e reportadas ao utilizador; as restantes são criadas.</td>
     </tr>
     <tr>
       <td><strong>AMB-06</strong></td>
       <td><em>"...indicando a data, a hora de início e de fim, a finalidade da reserva e o número previsto de participantes."</em></td>
       <td><strong>Validação da lotação:</strong> O sistema impede a reserva caso o número previsto de participantes exceda a lotação máxima do espaço?</td>
-      <td></td>
+      <td>Sim, o sistema impede a reserva se o número de participantes exceder a lotação máxima do espaço.</td>
     </tr>
     <tr>
       <td><strong>AMB-07</strong></td>
