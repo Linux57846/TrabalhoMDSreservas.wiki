@@ -158,13 +158,13 @@
       <td><strong>AMB-17</strong></td>
       <td><em>"Os gestores devem conseguir marcar um espaço ou equipamento como indisponível durante um período, por exemplo para manutenção ou obras. As reservas já existentes nesse período devem ser tratadas e os utilizadores afetados notificados."</em></td>
       <td><strong>Tratamento de reservas em manutenção:</strong> Que ação concreta ("tratadas") é aplicada às reservas já existentes quando surge um período de indisponibilidade?</td>
-      <td>As reservas ou requisições afetadas passam a Canceladas (motivo "indisponibilidade") e os utilizadores são notificados. Sem realocação automática.</td>
+      <td>As reservas ou requisições afetadas passam a Canceladas (motivo "indisponibilidade") e os utilizadores são notificados com pedido de realizar uma nova reserva de espaço ou equipamento.</td>
     </tr>
     <tr>
       <td><strong>AMB-18</strong></td>
       <td><em>"Pretende-se criar um sistema de backend..."</em> / <em>"...e os utilizadores afetados notificados."</em></td>
       <td><strong>Mecanismo de notificações:</strong> Sendo um sistema de <em>backend</em>, como são armazenadas e enviadas as notificações aos utilizadores?</td>
-      <td></td>
+      <td>As notificações são guardadas em um servidor proprio (destinatário, mensagem, data, lida) e de consulta interna. As notificações sao via email. </td>
     </tr>
     <tr>
       <td><strong>AMB-19</strong></td>
