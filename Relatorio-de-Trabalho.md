@@ -20,19 +20,19 @@
       <td><strong>AMB-01</strong></td>
       <td><em>"O sistema deve permitir aos gestores criar, editar e remover espaços..."</em></td>
       <td><strong>Remoção de espaços:</strong> O que acontece se um gestor remover um espaço que já tem reservas futuras ou histórico?</td>
-      <td></td>
+      <td>Remoção lógica: o espaço passa a Inativo e deixa de aparecer nas pesquisas. Só pode ser removido se não tiver reservas futuras Pendentes/Aprovadas; caso tenha, o gestor tem de as tratar primeiro (como em AMB-17). O histórico é sempre preservado.</td>
     </tr>
     <tr>
       <td><strong>AMB-02</strong></td>
       <td><em>"Para cada tipo de equipamento deve ser indicada a quantidade existente."</em> / <em>"Na devolução, deve ser possível registar o estado do equipamento e eventuais danos."</em></td>
       <td><strong>Quantidade vs. unidade:</strong> Como controlar unidades individuais danificadas se o registo inicial é feito apenas por quantidade total do tipo de equipamento?</td>
-      <td></td>
+      <td>Se o equimpamento estiver danificado sai da quantidade ou do stock ate ser reparado.</td>
     </tr>
     <tr>
       <td><strong>AMB-03</strong></td>
       <td><em>"Cada espaço pertence a um departamento ou serviço, que é responsável pela sua gestão. Para além dos espaços, o sistema deve também gerir equipamento que pode ser requisitado..."</em></td>
       <td><strong>Tutela dos equipamentos:</strong> A que departamento/serviço pertencem os equipamentos e quem é responsável por os criar, editar e aprovar?</td>
-      <td></td>
+      <td>Cada tipo de equipamento pertence a um departamento ouserviço. Os gestores desse departamento criam, editam e aprovam as requisições.</td>
     </tr>
     <tr>
       <td><strong>AMB-04</strong></td>
