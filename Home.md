@@ -47,7 +47,7 @@
     <tr>
       <td><a href="Descricao-Textual-Use-Cases"><strong>4. Descrição Textual dos Use Cases</strong></a></td>
       <td>Detalhe dos fluxos principal e alternativos, pré-condições e pós-condições de cada caso de uso.</td>
-      <td align="center">🟡 a planear</td>
+      <td align="center">🟡 a rever</td>
     </tr>
     <tr>
       <td><a href="Diagrama-de-Classes"><strong>5. Diagrama de Classes</strong></a></td>
