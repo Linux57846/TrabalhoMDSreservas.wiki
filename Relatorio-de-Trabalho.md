@@ -170,7 +170,7 @@
       <td><strong>AMB-19</strong></td>
       <td><em>"Os gestores devem conseguir listar todas as reservas dos espaços pelos quais são responsáveis, bem como consultar o histórico e a taxa de ocupação de cada espaço."</em></td>
       <td><strong>Cálculo da taxa de ocupação:</strong> Qual é a fórmula exata utilizada para calcular a taxa de ocupação de um espaço num determinado período?</td>
-      <td>dsdsdsdsdsdsdsdsdsdsdsdsdsdsdsdsd</td>
+      <td>taxa = horas reservadas / horas disponíveis, onde reservadas = reservas Aprovadas/Confirmadas (exclui Canceladas e Não comparência) e disponíveis = horário de funcionamento (08:00–20:00, parametrizável) menos períodos de indisponibilidade.</td>
     </tr>
   </tbody>
 </table>
