@@ -36,32 +36,32 @@ O utilizador (aluno, docente ou funcionário) deve poder registar-se com o seu e
     </tr>
     <tr>
       <td><strong>RU05</strong></td>
-      <td>regras de pedidos 2 - O utilizador deve poder submeter pedidos de reserva recorrentes semanais até uma data limite, sendo criada uma reserva individual para cada ocorrência livre e rejeitadas apenas as ocorrências em conflito, prevalecendo os exames no final do semestre.</td>
+      <td>REGRAS DE PEDIDOS 2 - O utilizador deve poder submeter pedidos de reserva recorrentes semanais até uma data limite, sendo criada uma reserva individual para cada ocorrência livre e rejeitadas apenas as ocorrências em conflito, prevalecendo os exames no final do semestre.</td>
       <td align="center"><code>AMB-05</code></td>
     </tr>
     <tr>
       <td><strong>RU06</strong></td>
-      <td>O utilizador deve poder requisitar equipamentos de forma isolada (sujeito a aprovação do gestor do departamento) ou associados à reserva de um espaço (acompanhando o estado da reserva associada).</td>
+      <td>REQUESICAO DE EQUIPAMENTOS - O utilizador deve poder requisitar equipamentos de forma isolada (sujeito a aprovação do gestor do departamento) ou associados à reserva de um espaço (acompanhando o estado da reserva associada).</td>
       <td align="center"><code>AMB-08</code></td>
     </tr>
     <tr>
       <td><strong>RU07</strong></td>
-      <td>O utilizador deve poder cancelar as suas reservas ou requisições até 24 horas antes da hora de início prevista.</td>
+      <td>CANCELAMENTO DE RESERVAS - O utilizador deve poder cancelar as suas reservas ou requisições até 24 horas antes da hora de início prevista.</td>
       <td align="center"><code>AMB-13</code></td>
     </tr>
     <tr>
       <td><strong>RU08</strong></td>
-      <td>O utilizador deve poder confirmar a utilização do espaço (<em>check-in</em>) a partir de 45 minutos antes do início da reserva, evitando a libertação automática e o registo de não comparência (sendo que duas não comparências consecutivas não justificadas bloqueiam novas reservas durante 30 dias, duplicando esse prazo em reincidências).</td>
+      <td>CONFIRMÇAO DE UTILIZAÇAO - O utilizador deve poder confirmar a utilização do espaço (<em>check-in</em>) a partir de 45 minutos antes do início da reserva, evitando a libertação automática e o registo de não comparência (sendo que duas não comparências consecutivas não justificadas bloqueiam novas reservas durante 30 dias, duplicando esse prazo em reincidências).</td>
       <td align="center"><code>AMB-14</code>, <code>AMB-15</code></td>
     </tr>
     <tr>
       <td><strong>RU09</strong></td>
-      <td>O utilizador deve poder consultar, a qualquer momento, a lista das suas reservas e requisições, o respetivo estado atual e o histórico.</td>
+      <td>CONSULTA DE RESERVAS - O utilizador deve poder consultar, a qualquer momento, a lista das suas reservas e requisições, o respetivo estado atual e o histórico.</td>
       <td align="center">—</td>
     </tr>
     <tr>
       <td><strong>RU10</strong></td>
-      <td>O utilizador deve poder consultar notificações internas no sistema e recebê-las por email sempre que ocorra uma alteração relevante nas suas reservas (aprovação, rejeição com motivo, cancelamento por indisponibilidade com pedido de nova reserva, ou cancelamento por prioridade de atividade letiva).</td>
+      <td>NOTIFICAÇOES DE ALTERAÇOES - O utilizador deve poder consultar notificações internas no sistema e recebê-las por email sempre que ocorra uma alteração relevante nas suas reservas (aprovação, rejeição com motivo, cancelamento por indisponibilidade com pedido de nova reserva, ou cancelamento por prioridade de atividade letiva).</td>
       <td align="center"><code>AMB-10</code>, <code>AMB-17</code>, <code>AMB-18</code></td>
     </tr>
   </tbody>
@@ -79,12 +79,12 @@ O utilizador (aluno, docente ou funcionário) deve poder registar-se com o seu e
   <tbody>
     <tr>
       <td><strong>RU11</strong></td>
-      <td>O aluno deve poder efetuar pedidos de reserva apenas para os espaços autorizados a estudantes e dentro do limite máximo de horas semanais definido, ficando todas as suas reservas sujeitas a aprovação do gestor.</td>
+      <td>RESERVAS DE ALUNOS - O aluno deve poder efetuar pedidos de reserva apenas para os espaços autorizados a estudantes e dentro do limite máximo de horas semanais definido, ficando todas as suas reservas sujeitas a aprovação do gestor.</td>
       <td align="center"><code>AMB-07</code></td>
     </tr>
     <tr>
       <td><strong>RU12</strong></td>
-      <td>O aluno deve poder requisitar equipamentos apenas quando associados a uma reserva de espaço, não podendo efetuar requisições isoladas.</td>
+      <td>EQUIPAMENTOS ASSOCIADOS - O aluno deve poder requisitar equipamentos apenas quando associados a uma reserva de espaço, não podendo efetuar requisições isoladas.</td>
       <td align="center"><code>AMB-07</code></td>
     </tr>
   </tbody>
@@ -102,12 +102,12 @@ O utilizador (aluno, docente ou funcionário) deve poder registar-se com o seu e
   <tbody>
     <tr>
       <td><strong>RU13</strong></td>
-      <td>O docente ou funcionário deve obter aprovação automática ao reservar salas de reuniões disponíveis, bem como aprovação automática para o equipamento associado a essa reserva caso existam unidades disponíveis.</td>
+      <td>APROVAÇAO AUTOMATICA - O docente ou funcionário deve obter aprovação automática ao reservar salas de reuniões disponíveis, bem como aprovação automática para o equipamento associado a essa reserva caso existam unidades disponíveis.</td>
       <td align="center"><code>AMB-08</code>, <code>AMB-12</code></td>
     </tr>
     <tr>
       <td><strong>RU14</strong></td>
-      <td>O docente deve poder submeter pedidos de reserva classificados como atividade letiva, os quais, após aprovação do gestor, têm prioridade e cancelam automaticamente eventuais reservas não letivas sobrepostas.</td>
+      <td>PRIORIDADE LETIVA - O docente deve poder submeter pedidos de reserva classificados como atividade letiva, os quais, após aprovação do gestor, têm prioridade e cancelam automaticamente eventuais reservas não letivas sobrepostas.</td>
       <td align="center"><code>AMB-10</code></td>
     </tr>
   </tbody>
@@ -125,37 +125,37 @@ O utilizador (aluno, docente ou funcionário) deve poder registar-se com o seu e
   <tbody>
     <tr>
       <td><strong>RU15</strong></td>
-      <td>O gestor deve poder efetuar reservas em nome próprio com as mesmas permissões de docente/funcionário, obtendo aprovação automática em salas de reuniões e nos restantes espaços pertencentes ao seu próprio departamento (e aguardando aprovação do gestor responsável nos restantes departamentos).</td>
+      <td>RESERVAS DO GESTOR - O gestor deve poder efetuar reservas em nome próprio com as mesmas permissões de docente/funcionário, obtendo aprovação automática em salas de reuniões e nos restantes espaços pertencentes ao seu próprio departamento (e aguardando aprovação do gestor responsável nos restantes departamentos).</td>
       <td align="center"><code>AMB-12</code></td>
     </tr>
     <tr>
       <td><strong>RU16</strong></td>
-      <td>O gestor deve poder criar, editar e desativar logicamente (passando ao estado <em>Inativo</em>, preservando o histórico) os espaços do seu departamento ou serviço, especificando edifício, tipo, lotação máxima, equipamento fixo e horário, desde que quaisquer reservas futuras pendentes ou aprovadas sejam previamente tratadas.</td>
+      <td>GESTAO DE ESPAÇOS - O gestor deve poder criar, editar e desativar logicamente (passando ao estado <em>Inativo</em>, preservando o histórico) os espaços do seu departamento ou serviço, especificando edifício, tipo, lotação máxima, equipamento fixo e horário, desde que quaisquer reservas futuras pendentes ou aprovadas sejam previamente tratadas.</td>
       <td align="center"><code>AMB-01</code></td>
     </tr>
     <tr>
       <td><strong>RU17</strong></td>
-      <td>O gestor deve poder criar, editar e gerir o inventário de tipos de equipamento requisitável pertencentes ao seu departamento ou serviço, retirando do stock disponível as unidades danificadas até que sejam reparadas.</td>
+      <td>GESTAO DE EQUIPAMENTOS - O gestor deve poder criar, editar e gerir o inventário de tipos de equipamento requisitável pertencentes ao seu departamento ou serviço, retirando do stock disponível as unidades danificadas até que sejam reparadas.</td>
       <td align="center"><code>AMB-02</code>, <code>AMB-03</code></td>
     </tr>
     <tr>
       <td><strong>RU18</strong></td>
-      <td>O gestor deve poder aprovar ou rejeitar pedidos pendentes de espaços e equipamentos do seu departamento (indicando obrigatoriamente o motivo em caso de rejeição), fazendo com que a aprovação de um pedido rejeite automaticamente os restantes pedidos pendentes sobrepostos.</td>
+      <td>APROVAÇAO DE PEDIDOS - O gestor deve poder aprovar ou rejeitar pedidos pendentes de espaços e equipamentos do seu departamento (indicando obrigatoriamente o motivo em caso de rejeição), fazendo com que a aprovação de um pedido rejeite automaticamente os restantes pedidos pendentes sobrepostos.</td>
       <td align="center"><code>AMB-08</code>, <code>AMB-09</code>, <code>AMB-10</code></td>
     </tr>
     <tr>
       <td><strong>RU19</strong></td>
-      <td>O gestor deve poder registar o levantamento e a devolução de equipamentos pertencentes ao seu departamento, registando o estado e eventuais danos na devolução; devoluções fora do prazo impedem o utilizador de fazer novas requisições de equipamento durante 30 dias (sem afetar a reserva de espaços).</td>
+      <td>LEVANTAMENTO E DEVOLUÇAO - O gestor deve poder registar o levantamento e a devolução de equipamentos pertencentes ao seu departamento, registando o estado e eventuais danos na devolução; devoluções fora do prazo impedem o utilizador de fazer novas requisições de equipamento durante 30 dias (sem afetar a reserva de espaços).</td>
       <td align="center"><code>AMB-02</code>, <code>AMB-16</code></td>
     </tr>
     <tr>
       <td><strong>RU20</strong></td>
-      <td>O gestor deve poder marcar espaços ou equipamentos do seu departamento como indisponíveis durante um período (manutenção ou obras), passando as reservas ou requisições afetadas ao estado <em>Cancelada</em> com o motivo "indisponibilidade" e notificando os utilizadores afetados.</td>
+      <td>GESTAO DE INDISPONIBILIDADE - O gestor deve poder marcar espaços ou equipamentos do seu departamento como indisponíveis durante um período (manutenção ou obras), passando as reservas ou requisições afetadas ao estado <em>Cancelada</em> com o motivo "indisponibilidade" e notificando os utilizadores afetados.</td>
       <td align="center"><code>AMB-17</code>, <code>AMB-18</code></td>
     </tr>
     <tr>
       <td><strong>RU21</strong></td>
-      <td>O gestor deve poder listar todas as reservas associadas aos espaços sob a sua responsabilidade, consultar o histórico completo e visualizar a taxa de ocupação por dia útil (relação entre horas aprovadas/confirmadas e horas disponíveis entre as 08:00 e as 20:00, deduzidos períodos de indisponibilidade).</td>
+      <td>CONSULTA E OCUPAÇAO - O gestor deve poder listar todas as reservas associadas aos espaços sob a sua responsabilidade, consultar o histórico completo e visualizar a taxa de ocupação por dia útil (relação entre horas aprovadas/confirmadas e horas disponíveis entre as 08:00 e as 20:00, deduzidos períodos de indisponibilidade).</td>
       <td align="center"><code>AMB-19</code></td>
     </tr>
   </tbody>
@@ -173,12 +173,12 @@ O utilizador (aluno, docente ou funcionário) deve poder registar-se com o seu e
   <tbody>
     <tr>
       <td><strong>RU22</strong></td>
-      <td>O administrador deve poder criar e gerir os departamentos e serviços da Universidade de Évora no sistema.</td>
+      <td>GESTAO DE DEPARTAMENTOS - O administrador deve poder criar e gerir os departamentos e serviços da Universidade de Évora no sistema.</td>
       <td align="center"><code>AMB-11</code></td>
     </tr>
     <tr>
       <td><strong>RU23</strong></td>
-      <td>O administrador deve poder registar contas de gestores e associá-los aos respetivos departamentos ou serviços pelos quais ficam responsáveis.</td>
+      <td>GESTAO DE GESTORES - O administrador deve poder registar contas de gestores e associá-los aos respetivos departamentos ou serviços pelos quais ficam responsáveis.</td>
       <td align="center"><code>AMB-11</code></td>
     </tr>
   </tbody>
