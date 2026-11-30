@@ -114,7 +114,7 @@
       <td><strong>AMB-12</strong></td>
       <td><em>"As reservas feitas por docentes e funcionários em salas de reuniões são aprovadas automaticamente, desde que o espaço esteja disponível. As restantes reservas devem ser aprovadas pelo gestor..."</em></td>
       <td><strong>Gestor a fazer reservas:</strong> Um gestor pode também efetuar reservas em nome próprio (como docente ou funcionário)?</td>
-      <td>Sim, o adiminstrador tem também as permissões de docentes e funcionários. Reservas em salas de reuniões seguem a regra automática; nas restantes, se o espaço for do seu departamento, a aprovação é automática; caso contrário, aprova o administrador responsável.</td>
+      <td>Sim, o gestor tem também as permissões de docente/funcionário. Reservas em salas de reuniões seguem a regra automática; nas restantes, se o espaço for do seu departamento, a aprovação é automática; caso contrário, aprova o gestor responsável</td>
     </tr>
   </tbody>
 </table>
@@ -134,13 +134,13 @@
       <td><strong>AMB-13</strong></td>
       <td><em>"Os utilizadores podem cancelar as suas reservas até um determinado período antes do início."</em></td>
       <td><strong>Prazo de cancelamento:</strong> Qual é a antecedência mínima exigida para que o utilizador possa cancelar uma reserva?</td>
-      <td>Cancelamento permitido até 24 horas antes do início</td>
+      <td>Cancelamento permitido até 24 horas antes do início.</td>
     </tr>
     <tr>
       <td><strong>AMB-14</strong></td>
       <td><em>"No início de cada reserva, o utilizador deve confirmar a utilização do espaço. As reservas que não sejam confirmadas são libertadas de forma automática e ficam registadas como não comparência."</em></td>
       <td><strong>Janela de confirmação (<em>check-in</em>):</strong> Qual é a janela temporal de tolerância para confirmar a utilização antes de ser registada não comparência?</td>
-      <td>Confirmação possível de 15 min antes até 15 min depois do início. Passada a janela, a reserva é libertada e registada como Não comparência.</td>
+      <td>Confirmação possível de 15 min antes até 15 min depois do início. Passada a janela, a reserva é libertada e registada como-- Não comparência.</td>
     </tr>
     <tr>
       <td><strong>AMB-15</strong></td>
