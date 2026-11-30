@@ -42,7 +42,7 @@
     <tr>
       <td><a href="Diagrama-de-Use-Cases"><strong>3. Diagrama de Use Cases</strong></a></td>
       <td>Representação gráfica dos atores e respetivos casos de uso do sistema.</td>
-      <td align="center">🟢 Pendente</td>
+      <td align="center">🟢 Feito</td>
     </tr>
     <tr>
       <td><a href="Descricao-Textual-Use-Cases"><strong>4. Descrição Textual dos Use Cases</strong></a></td>
