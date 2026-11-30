@@ -15,7 +15,7 @@
   <tbody>
     <tr>
       <td><strong>RU01</strong></td>
-      <td>****REGISTRO E AUTENTIFICAÇÃO**** - 
+      <td>REGISTRO E AUTENTIFICAÇÃO - 
 O utilizador (aluno, docente ou funcionário) deve poder registar-se com o seu email institucional e respetivo perfil, e autenticar-se através de email e palavra-passe para aceder às funcionalidades permitidas.</td>
       <td align="center"><code>AMB-11</code>, <code>AMB-12</code></td>
     </tr>
