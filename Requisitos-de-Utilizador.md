@@ -21,6 +21,7 @@ O utilizador (aluno, docente ou funcionário) deve poder registar-se com o seu e
     </tr>
     <tr>
       <td><strong>RU02</strong></td>
+       <td>PESQUISA COM FILTRO.
       <td>O utilizador deve poder pesquisar espaços ativos e disponíveis num determinado dia e intervalo horário, aplicando filtros por edifício, tipo de espaço, lotação mínima e equipamento fixo existente.</td>
       <td align="center"><code>AMB-01</code></td>
     </tr>
