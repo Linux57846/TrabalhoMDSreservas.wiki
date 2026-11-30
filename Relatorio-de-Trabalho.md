@@ -76,7 +76,7 @@
       <td><strong>AMB-08</strong></td>
       <td><em>"O equipamento pode ser requisitado de forma isolada ou associado à reserva de um espaço."</em> / <em>"As reservas feitas por docentes e funcionários em salas de reuniões são aprovadas automaticamente..."</em></td>
       <td><strong>Equipamento isolado vs. associado:</strong> A requisição isolada de equipamento requer sempre aprovação? E quando associado a uma reserva automática de sala de reuniões?</td>
-      <td>Requisição isolada: sempre aprovada pelo gestor do departamento do equipamento. Requisição associada a uma reserva aprovada automaticamente: aprovada automaticamente se houver unidades disponíveis. Associada a uma reserva pendente: segue o estado da reserva.</td>
+      <td>@@@@@@@Requisição isolada: sempre aprovada pelo gestor do departamento do equipamento. Requisição associada a uma reserva aprovada automaticamente: aprovada automaticamente se houver unidades disponíveis. Associada a uma reserva pendente: segue o estado da reserva.@@@@@</td>
     </tr>
   </tbody>
 </table>
@@ -96,13 +96,13 @@
       <td><strong>AMB-09</strong></td>
       <td><em>"Não podem existir duas reservas aprovadas para o mesmo espaço em períodos sobrepostos."</em></td>
       <td><strong>Pedidos pendentes sobrepostos:</strong> Podem coexistir vários pedidos <em>pendentes</em> para o mesmo horário até um ser aprovado?</td>
-      <td></td>
+      <td>Sim, podem coexistir vários pedidos Pendentes no mesmo horário. Ao aprovar um, os restantes sobrepostos são rejeitados automaticamente.</td>
     </tr>
     <tr>
       <td><strong>AMB-10</strong></td>
       <td><em>"As atividades letivas têm prioridade sobre as restantes reservas."</em></td>
       <td><strong>Prioridade de atividades letivas:</strong> Como atua o sistema na prática quando é pedida uma atividade letiva para um horário já ocupado por outra reserva?</td>
-      <td></td>
+      <td>Uma reserva de atividade letiva (feita por docentes, aprovada pelo gestor) que colide com reservas não letivas cancela-as automaticamente/</td>
     </tr>
     <tr>
       <td><strong>AMB-11</strong></td>
