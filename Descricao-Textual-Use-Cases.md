@@ -110,4 +110,200 @@ Cada descrição textual aqui é composta por:
 **Extensões:**
 * **3a. A data final indicada ultrapassa o limite de um semestre:**
   1. O sistema alerta o utilizador para o limite semestral e solicita o ajuste da data final, voltando ao passo 2.
-* **4a. Pelo menos uma das datas da recorrência colide com uma
+* **4a. Pelo menos uma das datas da recorrência colide com uma reserva já existente:**
+  1. O sistema rejeita o pedido recorrente na totalidade, indica as datas em conflito e regressa ao passo 2.
+
+---
+
+### UC06 — Cancelar Reservas Não Letivas Conflituantes
+* **Ator Principal:** Docente (acionado automaticamente pelo sistema durante `UC04`)
+* **Atores Secundários:** —
+* **Pré-condições:** Estende `UC04 — Reservar Atividade Letiva`. Foi submetida e aprovada uma reserva de atividade letiva para um espaço e horário ocupados por reservas não letivas.
+
+**Cenário Principal de Sucesso:**
+1. O sistema identifica todas as reservas não letivas (pendentes ou aprovadas) sobrepostas ao horário da atividade letiva.
+2. O sistema altera automaticamente o estado dessas reservas para **Cancelada**, registando a justificação *"Prioridade letiva"*.
+3. O sistema liberta o espaço para a atividade letiva e devolve o controlo ao caso de uso base.
+
+**Extensões:**
+* — *(Fluxo automático interno acionado apenas quando se verifica colisão).*
+
+---
+
+### UC07 — Confirmar Reserva (Check-in)
+* **Ator Principal:** Utilizador (Aluno, Docente, Funcionário ou Gestor de Departamento)
+* **Atores Secundários:** —
+* **Pré-condições:** O utilizador possui uma reserva com estado *Aprovada* agendada para o próprio dia.
+
+**Cenário Principal de Sucesso:**
+1. O utilizador acede às suas reservas aprovadas e seleciona a opção de confirmar presença (*check-in*).
+2. O sistema verifica que o pedido é efetuado dentro da janela permitida (até 45 minutos antes da hora de início da reserva).
+3. O sistema regista a confirmação da reserva, mantém o espaço alocado ao utilizador e apresenta a confirmação no ecrã.
+
+**Extensões:**
+* **2a. O utilizador não efetua a confirmação até 45 minutos antes do início da reserva:**
+  1. O sistema liberta automaticamente o espaço para outros utilizadores e regista uma **não comparência** no histórico do utilizador.
+  2. Se o utilizador atingir 2 não comparências consecutivas não justificadas, o sistema bloqueia novas reservas durante 30 dias (duplicando o período de bloqueio por cada nova reincidência).
+
+---
+
+### UC08 — Cancelar Reserva
+* **Ator Principal:** Utilizador (Aluno, Docente, Funcionário ou Gestor de Departamento)
+* **Atores Secundários:** —
+* **Pré-condições:** O utilizador possui uma reserva ativa (nos estados *Pendente* ou *Aprovada*) cujo início ainda não ocorreu.
+
+**Cenário Principal de Sucesso:**
+1. O utilizador consulta a lista das suas reservas ativas e seleciona a reserva que pretende anular.
+2. O sistema valida que faltam pelo menos 24 horas para a hora de início da reserva.
+3. O utilizador confirma a intenção de cancelar.
+4. O sistema atualiza o estado da reserva para **Cancelada**, liberta o horário do espaço e apresenta a confirmação do cancelamento.
+
+**Extensões:**
+* **2a. Faltam menos de 24 horas para o início da reserva:**
+  1. O sistema informa que a antecedência mínima de 24 horas foi ultrapassada, impede o cancelamento e termina o caso de uso.
+
+---
+
+### UC09 — Requisitar Equipamento
+* **Ator Principal:** Utilizador (Aluno, Docente, Funcionário ou Gestor de Departamento)
+* **Atores Secundários:** —
+* **Pré-condições:** O utilizador não possui bloqueios ativos por atrasos na devolução e existem unidades operacionais disponíveis do equipamento pretendido.
+
+**Cenário Principal de Sucesso:**
+1. O sistema executa <u>UC01 — Controlo de Acesso (Autenticar)</u>.
+2. O utilizador seleciona o tipo de equipamento pretendido, a quantidade e o período de requisição (data/hora de levantamento e devolução).
+3. O sistema verifica que o utilizador tem perfil de Docente, Funcionário ou Gestor (permitindo requisição isolada ou associada a uma reserva de espaço) e confirma que existe stock operacional suficiente (excluindo unidades danificadas ou em manutenção).
+4. O sistema regista o pedido de requisição e informa o utilizador do respetivo estado (aprovado automaticamente se pertencente ao seu departamento, ou pendente de aprovação do gestor do departamento proprietário do equipamento).
+
+**Extensões:**
+* **1a. Utilizador bloqueado por atraso na devolução de equipamento:**
+  1. O sistema informa o utilizador do impedimento ativo e da data de término do bloqueio, terminando o caso de uso.
+* **3a. O utilizador tem perfil de Aluno:**
+  1. O sistema exige que o aluno associe o pedido a uma reserva de espaço ativa em seu nome (caso não exista, recusa o pedido e termina o caso de uso).
+  2. O sistema regista a requisição com o estado **Pendente** (sujeita a aprovação do gestor) e informa o aluno.
+* **3b. Quantidade operacional insuficiente para o período solicitado:**
+  1. O sistema informa a quantidade máxima disponível nesse horário e regressa ao passo 2.
+
+---
+
+### UC10 — Aprovar / Rejeitar Pedidos
+* **Ator Principal:** Gestor de Departamento
+* **Atores Secundários:** —
+* **Pré-condições:** Existem pedidos de reserva de espaço ou requisição de equipamento no estado *Pendente* associados ao departamento gerido pelo gestor.
+
+**Cenário Principal de Sucesso:**
+1. O sistema executa <u>UC01 — Controlo de Acesso (Autenticar)</u>.
+2. O gestor consulta a lista de pedidos pendentes do seu departamento.
+3. O gestor seleciona um pedido e opta por **Aprovar**.
+4. O sistema atualiza o estado do pedido para **Aprovado**, identifica eventuais pedidos pendentes sobrepostos para o mesmo recurso/horário e altera o estado desses pedidos para **Rejeitado**.
+5. O sistema executa <u>UC16 — Enviar Notificação</u> para informar o requerente da aprovação e os restantes utilizadores da rejeição.
+
+**Extensões:**
+* **3a. O gestor opta por Rejeitar o pedido:**
+  1. O gestor introduz o motivo da rejeição.
+  2. O sistema altera o estado do pedido para **Rejeitado**, executa <u>UC16 — Enviar Notificação</u> para informar o requerente e termina o caso de uso.
+
+---
+
+### UC11 — Gerir Espaços e Equipamentos
+* **Ator Principal:** Gestor de Departamento
+* **Atores Secundários:** —
+* **Pré-condições:** O departamento associado ao gestor encontra-se criado no sistema.
+
+**Cenário Principal de Sucesso:**
+1. O sistema executa <u>UC01 — Controlo de Acesso (Autenticar)</u>.
+2. O gestor acede ao painel de recursos do seu departamento e escolhe criar ou editar um espaço (nome, edifício, tipo, lotação máxima, permissão de reserva por alunos) ou tipo de equipamento (designação, quantidade total e estado operacional de cada unidade).
+3. O gestor preenche ou altera os dados pretendidos e submete as alterações.
+4. O sistema valida os dados, atualiza o inventário e o stock disponível (excluindo unidades marcadas como danificadas ou em manutenção) e apresenta a confirmação.
+
+**Extensões:**
+* **2a. O gestor solicita a remoção de um espaço ou equipamento:**
+  1. O sistema verifica se existem reservas ou requisições futuras (pendentes ou aprovadas) associadas ao recurso.
+  2. Caso não existam, o sistema efetua uma **remoção lógica** (marca o recurso como inativo, retirando-o das pesquisas mas preservando todo o histórico) e termina o caso de uso.
+  3. Caso existam reservas futuras, o sistema impede a remoção e informa o gestor de que deve tratá-las previamente.
+
+---
+
+### UC12 — Marcar Indisponibilidade (Manutenção / Obras)
+* **Ator Principal:** Gestor de Departamento
+* **Atores Secundários:** —
+* **Pré-condições:** O gestor encontra-se autenticado e o espaço ou equipamento pertence ao seu departamento.
+
+**Cenário Principal de Sucesso:**
+1. O gestor seleciona um espaço ou equipamento do seu departamento e escolhe a opção de marcar indisponibilidade.
+2. O gestor define o período de início e fim da indisponibilidade e indica o motivo (ex.: obras, reparação ou manutenção).
+3. O sistema bloqueia o recurso para novas reservas ou requisições durante o intervalo definido.
+4. O sistema cancela automaticamente todas as reservas ou requisições futuras existentes nesse período e executa <u>UC16 — Enviar Notificação</u> para alertar os utilizadores afetados com sugestão para submeterem um novo pedido.
+
+**Extensões:**
+* **4a. Não existem reservas ou requisições afetadas no período definido:**
+  1. O sistema apenas regista o bloqueio de indisponibilidade e apresenta a confirmação ao gestor.
+
+---
+
+### UC13 — Registar Levantamento e Devolução
+* **Ator Principal:** Gestor de Departamento
+* **Atores Secundários:** —
+* **Pré-condições:** Existe uma requisição de equipamento com estado *Aprovada* pertencente ao departamento do gestor.
+
+**Cenário Principal de Sucesso:**
+1. O gestor localiza a requisição aprovada do utilizador e regista o **levantamento** do equipamento, registando a data e hora de entrega.
+2. Aquando da entrega do material pelo utilizador, o gestor regista a **devolução**, verifica o estado físico das unidades e confirma que se encontram operacionais.
+3. O sistema encerra a requisição como **Concluída** e repõe as unidades na quantidade disponível do departamento.
+
+**Extensões:**
+* **2a. O equipamento é devolvido danificado:**
+  1. O gestor regista o dano nas unidades afetadas.
+  2. O sistema retira automaticamente essas unidades da quantidade disponível (stock) até que sejam reparadas e concluídas em `UC11`.
+* **2b. A devolução ocorre fora do prazo estipulado (atraso):**
+  1. O sistema regista o incumprimento e bloqueia o utilizador de efetuar novas requisições de equipamento durante 30 dias.
+  2. Caso o atraso não seja justificado, o sistema estende o bloqueio de 30 dias também à reserva de espaços.
+
+---
+
+### UC14 — Consultar Histórico e Taxa de Ocupação
+* **Ator Principal:** Gestor de Departamento
+* **Atores Secundários:** —
+* **Pré-condições:** O gestor encontra-se autenticado e existem registos associados aos recursos do seu departamento.
+
+**Cenário Principal de Sucesso:**
+1. O gestor acede à área de relatórios e estatísticas do seu departamento.
+2. O gestor seleciona o espaço ou período pretendido para consulta.
+3. O sistema apresenta o histórico de reservas e requisições, as regras de utilização ativas e a taxa de ocupação por dia útil, calculada pela razão entre as horas efetivamente reservadas (excluindo cancelamentos e não comparências) e o total de horas disponíveis no horário de funcionamento (08h00 às 20h00).
+
+**Extensões:**
+* **3a. Não existem registos de utilização no intervalo selecionado:**
+  1. O sistema apresenta o histórico vazio e indica uma taxa de ocupação de 0%.
+
+---
+
+### UC15 — Gerir Departamentos e Gestores
+* **Ator Principal:** Administrador
+* **Atores Secundários:** —
+* **Pré-condições:** —
+
+**Cenário Principal de Sucesso:**
+1. O sistema executa <u>UC01 — Controlo de Acesso (Autenticar)</u> e valida o perfil de Administrador.
+2. O administrador acede à gestão organizacional e cria ou edita um departamento ou serviço.
+3. O administrador regista um novo gestor de departamento (ou seleciona um existente) e associa-o ao respetivo departamento ou serviço.
+4. O sistema guarda a estrutura organizacional, atualiza as permissões do gestor e apresenta a confirmação.
+
+**Extensões:**
+* **2a. O nome ou código do departamento já se encontra registado:**
+  1. O sistema alerta o administrador para a duplicação e solicita novos dados, regressando ao passo 2.
+
+---
+
+### UC16 — Enviar Notificação
+* **Ator Principal:** Sistema (invocado via `<<include>>` por `UC10` e `UC12`)
+* **Atores Secundários:** Serviço de E-mail (Google Mail)
+* **Pré-condições:** Ocorreu um evento relevante numa reserva ou requisição (aprovação, rejeição ou cancelamento por indisponibilidade/manutenção).
+
+**Cenário Principal de Sucesso:**
+1. O sistema gera uma notificação interna contendo o destinatário, o conteúdo da mensagem, a data/hora de emissão e o estado *Não lida*.
+2. O sistema disponibiliza a notificação para consulta interna na plataforma.
+3. O sistema estabelece comunicação com o ator secundário **Serviço de E-mail (Google Mail)** e envia uma cópia da notificação para o endereço institucional do destinatário.
+
+**Extensões:**
+* **3a. Falha temporária na comunicação com o Serviço de E-mail (Google Mail):**
+  1. O sistema garante a gravação da notificação interna na plataforma e agenda uma nova tentativa de envio por correio eletrónico.
