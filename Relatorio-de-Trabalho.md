@@ -168,9 +168,14 @@
     </tr>
     <tr>
       <td><strong>AMB-19</strong></td>
-      <td><em>"Os gestores devem conseguir listar todas as reservas dos espaços pelos quais são responsáveis, bem como consultar o histórico e a taxa de ocupação de cada espaço."</em></td>
+      <td><em>"Os gestores devem conseguir listar todas as reservas dos espaços
+pelos quais são responsáveis, bem como consultar o histórico e a taxa de ocupação de cada espaço."</em></td>
       <td><strong>Cálculo da taxa de ocupação:</strong> Qual é a fórmula exata utilizada para calcular a taxa de ocupação de um espaço num determinado período?</td>
       <td>Por dia Util, em que taxa = horas reservadas / horas disponíveis, onde reservadas = reservas Aprovadas/Confirmadas (exclui Canceladas e Não comparência) e disponíveis = horário de funcionamento (08:00–20:00) menos períodos de indisponibilidade.</td>
     </tr>
   </tbody>
 </table>
+<p>
+  A resolução destas ambiguidades permite fixar critérios objetivos para pontos que estavam omissos ou pouco claros no enunciado inicial. As decisões aqui tomadas servem de base direta para os próximos capítulos — nomeadamente a especificação de **Requisitos de Utilizador** e de **Requisitos de Sistema** —, onde estas regras de negócio (como prazos de confirmação e cancelamento, limites anuais, prioridades letivas e penalizações) passam a ser formalizadas. Desta forma, garante-se que toda a especificação, incluindo a modelação posterior em UML (Diagrama de Casos de Uso e Diagrama de Classes), mantém coerência e rastreabilidade do início ao fim.
+ 
+</p>
