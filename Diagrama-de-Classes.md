@@ -48,10 +48,12 @@ Estas classes materializam as interações dinâmicas entre os utilizadores e os
 
 ---
 
-## 4. Enumerações (`<<enumeration>>`)
+4. Enumerações (<<enumeration>>)
 
-Para garantir a integridade dos estados e evitar valores arbitrários nos atributos críticos, foram definidas três enumerações:
+Para garantir a integridade dos estados e evitar valores arbitrários nos atributos críticos, foram definidas cinco enumerações:
 
-* **`EstadoPedido`:** Controla a máquina de estados tanto de `ReservaEspaco` como de `RequisicaoEquipamento`, abrangendo os estados `PENDENTE`, `APROVADA`, `REJEITADA`, `CANCELADA`, `CONCLUIDA` e `NAO_COMPARENCIA`.
-* **`EstadoEquipamento`:** Define a condição física de cada `UnidadeEquipamento` (`OPERACIONAL`, `DANIFICADO`, `EM_MANUTENCAO`), determinando diretamente a sua disponibilidade no stock.
-* **`Periodicidade`:** Restringe as opções de agendamento em `Recorrencia` aos intervalos suportados pelo sistema (`SEMANAL` e `QUINZENAL`).
+EstadoReserva: Estados de ReservaEspaco: PENDENTE, APROVADA, REJEITADA, CANCELADA, CONFIRMADA e NAO_COMPARENCIA.
+EstadoRequisicao: Estados de RequisicaoEquipamento: PENDENTE, APROVADA, REJEITADA, CANCELADA, LEVANTADO e DEVOLVIDO.
+TipoReserva: Prioridade da reserva: NORMAL, LETIVA e EXAME.
+EstadoEquipamento: Condição física de cada UnidadeEquipamento (OPERACIONAL, DANIFICADO, EM_MANUTENCAO), determinando diretamente a sua disponibilidade no stock.
+Periodicidade: Intervalos de agendamento suportados em Recorrencia: apenas SEMANAL
