@@ -51,7 +51,7 @@ O utilizador (aluno, docente ou funcionário) deve poder registar-se com o seu e
     </tr>
     <tr>
       <td><strong>RU08</strong></td>
-      <td><strong>CONFIRMÇAO DE UTILIZAÇAO</strong> - O utilizador deve poder confirmar a utilização do espaço (<em>check-in</em>) a partir de 45 minutos antes do início da reserva, evitando a libertação automática e o registo de não comparência (sendo que duas não comparências consecutivas não justificadas bloqueiam novas reservas durante 30 dias, duplicando esse prazo em reincidências).</td>
+      <td><strong>CONFIRMÇAO DE UTILIZAÇAO</strong> - O utilizador deve poder confirmar a utilização do espaço (<em>check-in</em>) 45 minutos antes do início da reserva, evitando a libertação automática e o registo de não comparência (sendo que duas não comparências consecutivas não justificadas bloqueiam novas reservas durante 30 dias, duplicando esse prazo em reincidências).</td>
       <td align="center"><code>AMB-14</code>, <code>AMB-15</code></td>
     </tr>
     <tr>
