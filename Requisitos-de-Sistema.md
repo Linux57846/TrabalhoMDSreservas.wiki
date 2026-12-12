@@ -197,7 +197,7 @@
     </tr>
     <tr>
       <td><strong>RF24</strong></td>
-      <td><strong>CONFIRMAÇÃO DE UTILIZAÇÃO (CHECK-IN).</strong><br>O sistema deve permitir ao utilizador confirmar a utilização do espaço (<em>check-in</em>) a partir de 45 minutos antes da hora de início da reserva, transitando o estado da reserva de <em>Aprovada</em> para <em>Confirmada</em>.</td>
+      <td><strong>CONFIRMAÇÃO DE UTILIZAÇÃO (CHECK-IN).</strong><br>O sistema deve permitir ao utilizador confirmar a utilização do espaço (<em>check-in</em>) 45 minutos antes da hora de início da reserva, transitando o estado da reserva de <em>Aprovada</em> para <em>Confirmada</em>.</td>
       <td align="center"><code>RU08</code>, <code>AMB-14</code></td>
     </tr>
     <tr>
