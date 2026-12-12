@@ -165,24 +165,25 @@ Cada descrição textual aqui é composta por:
 ---
 
 ### UC09 — Requisitar Equipamento
-* **Ator Principal:** Utilizador (Aluno, Docente, Funcionário ou Gestor de Departamento)
-* **Atores Secundários:** —
-* **Pré-condições:** O utilizador não possui bloqueios ativos por atrasos na devolução e existem unidades operacionais disponíveis do equipamento pretendido.
+
+**Ator Principal:** Utilizador (Aluno, Docente, Funcionário ou Gestor de Departamento)
+**Atores Secundários:** —
+**Pré-condições:** O utilizador não possui bloqueio ativo de requisições por atraso na devolução e existem unidades operacionais disponíveis do equipamento pretendido.
 
 **Cenário Principal de Sucesso:**
-1. O sistema executa <u>UC01 — Controlo de Acesso (Autenticar)</u>.
-2. O utilizador seleciona o tipo de equipamento pretendido, a quantidade e o período de requisição (data/hora de levantamento e devolução).
-3. O sistema verifica que o utilizador tem perfil de Docente, Funcionário ou Gestor (permitindo requisição isolada ou associada a uma reserva de espaço) e confirma que existe stock operacional suficiente (excluindo unidades danificadas ou em manutenção).
-4. O sistema regista o pedido de requisição e informa o utilizador do respetivo estado (aprovado automaticamente se pertencente ao seu departamento, ou pendente de aprovação do gestor do departamento proprietário do equipamento).
+1. O sistema executa UC01 — Controlo de Acesso (Autenticar).
+2. O utilizador seleciona o tipo de equipamento pretendido, a quantidade e o período de requisição (data/hora de levantamento e devolução), de forma isolada ou associada a uma reserva de espaço.
+3. O sistema verifica que o utilizador tem perfil de Docente, Funcionário ou Gestor (podendo requisitar de forma isolada ou associada) e confirma que existe stock operacional suficiente no período (excluindo unidades danificadas ou em manutenção).
+4. O sistema regista o pedido e define o estado: **Pendente** se a requisição for isolada (aguardando aprovação do gestor do departamento proprietário do equipamento); **Aprovada** automaticamente se estiver associada a uma reserva aprovada automaticamente e existirem unidades disponíveis; se estiver associada a uma reserva Pendente, acompanha o estado dessa reserva.
 
 **Extensões:**
 * **1a. Utilizador bloqueado por atraso na devolução de equipamento:**
-  1. O sistema informa o utilizador do impedimento ativo e da data de término do bloqueio, terminando o caso de uso.
+  O sistema informa o utilizador do impedimento ativo e da data de término do bloqueio, terminando o caso de uso.
 * **3a. O utilizador tem perfil de Aluno:**
   1. O sistema exige que o aluno associe o pedido a uma reserva de espaço ativa em seu nome (caso não exista, recusa o pedido e termina o caso de uso).
-  2. O sistema regista a requisição com o estado **Pendente** (sujeita a aprovação do gestor) e informa o aluno.
+  2. O sistema regista a requisição com o estado Pendente e informa o aluno.
 * **3b. Quantidade operacional insuficiente para o período solicitado:**
-  1. O sistema informa a quantidade máxima disponível nesse horário e regressa ao passo 2.
+  O sistema informa a quantidade máxima disponível nesse horário e regressa ao passo 2.
 
 ---
 
@@ -205,22 +206,25 @@ Cada descrição textual aqui é composta por:
 
 ---
 
-### UC11 — Gerir Espaços e Equipamentos
-* **Ator Principal:** Gestor de Departamento
-* **Atores Secundários:** —
-* **Pré-condições:** O departamento associado ao gestor encontra-se criado no sistema.
+## UC11 — Gerir Espaços e Equipamentos
+
+**Ator Principal:** Gestor de Departamento
+**Atores Secundários:** —
+**Pré-condições:** O departamento associado ao gestor encontra-se criado no sistema.
 
 **Cenário Principal de Sucesso:**
-1. O sistema executa <u>UC01 — Controlo de Acesso (Autenticar)</u>.
-2. O gestor acede ao painel de recursos do seu departamento e escolhe criar ou editar um espaço (nome, edifício, tipo, lotação máxima, permissão de reserva por alunos) ou tipo de equipamento (designação, quantidade total e estado operacional de cada unidade).
+1. O sistema executa UC01 — Controlo de Acesso (Autenticar).
+2. O gestor acede ao painel de recursos do seu departamento e escolhe criar ou editar um espaço (nome, edifício, tipo, lotação máxima, equipamento fixo, horário de funcionamento, permissão de reserva por alunos) ou um tipo de equipamento (designação, categoria, quantidade total e estado operacional de cada unidade).
 3. O gestor preenche ou altera os dados pretendidos e submete as alterações.
 4. O sistema valida os dados, atualiza o inventário e o stock disponível (excluindo unidades marcadas como danificadas ou em manutenção) e apresenta a confirmação.
 
 **Extensões:**
 * **2a. O gestor solicita a remoção de um espaço ou equipamento:**
   1. O sistema verifica se existem reservas ou requisições futuras (pendentes ou aprovadas) associadas ao recurso.
-  2. Caso não existam, o sistema efetua uma **remoção lógica** (marca o recurso como inativo, retirando-o das pesquisas mas preservando todo o histórico) e termina o caso de uso.
-  3. Caso existam reservas futuras, o sistema impede a remoção e informa o gestor de que deve tratá-las previamente.
+  2. Caso não existam, o sistema efetua uma remoção lógica (marca o recurso como inativo, retirando-o das pesquisas mas preservando todo o histórico) e termina o caso de uso.
+  3. Caso existam, o sistema impede a remoção e informa o gestor de que deve tratá-las previamente.
+* **2b. O gestor regista a reparação de unidades danificadas:**
+  O sistema repõe essas unidades na quantidade disponível do tipo de equipamento.
 
 ---
 
@@ -241,23 +245,23 @@ Cada descrição textual aqui é composta por:
 
 ---
 
-### UC13 — Registar Levantamento e Devolução
-* **Ator Principal:** Gestor de Departamento
-* **Atores Secundários:** —
-* **Pré-condições:** Existe uma requisição de equipamento com estado *Aprovada* pertencente ao departamento do gestor.
+## UC13 — Registar Levantamento e Devolução
+
+**Ator Principal:** Gestor de Departamento
+**Atores Secundários:** —
+**Pré-condições:** Existe uma requisição de equipamento com estado Aprovada pertencente ao departamento do gestor.
 
 **Cenário Principal de Sucesso:**
-1. O gestor localiza a requisição aprovada do utilizador e regista o **levantamento** do equipamento, registando a data e hora de entrega.
-2. Aquando da entrega do material pelo utilizador, o gestor regista a **devolução**, verifica o estado físico das unidades e confirma que se encontram operacionais.
-3. O sistema encerra a requisição como **Concluída** e repõe as unidades na quantidade disponível do departamento.
+1. O gestor localiza a requisição aprovada do utilizador e regista o levantamento do equipamento (data e hora efetivas e unidades entregues). O estado passa a Levantado.
+2. Aquando da devolução do material pelo utilizador, o gestor regista a devolução (data e hora efetivas), verifica o estado de conservação de cada unidade e confirma que se encontram operacionais.
+3. O sistema altera o estado da requisição para Devolvido e repõe as unidades na quantidade disponível do departamento.
 
 **Extensões:**
 * **2a. O equipamento é devolvido danificado:**
   1. O gestor regista o dano nas unidades afetadas.
-  2. O sistema retira automaticamente essas unidades da quantidade disponível (stock) até que sejam reparadas e concluídas em `UC11`.
-* **2b. A devolução ocorre fora do prazo estipulado (atraso):**
-  1. O sistema regista o incumprimento e bloqueia o utilizador de efetuar novas requisições de equipamento durante 30 dias.
-  2. Caso o atraso não seja justificado, o sistema estende o bloqueio de 30 dias também à reserva de espaços.
+  2. O sistema retira automaticamente essas unidades da quantidade disponível (stock) até que a reparação seja registada em UC11.
+* **2b. O prazo de devolução termina sem que o equipamento tenha sido devolvido (ou a devolução é registada fora do prazo):**
+  O sistema deteta o atraso, regista o incumprimento e bloqueia o utilizador de efetuar novas requisições de equipamento durante 30 dias, sem restringir a realização de reservas de espaços.
 
 ---
 
