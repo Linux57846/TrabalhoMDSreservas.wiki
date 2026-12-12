@@ -35,16 +35,16 @@ Este grupo modela o património físico da instituição e a forma como a sua di
 ---
 
 ## 3. Reservas, Requisições e Notificações
-
+ 
 Estas classes materializam as interações dinâmicas entre os utilizadores e os recursos do sistema.
-
-* **`ReservaEspaco`:** Centraliza o pedido e o ciclo de vida da ocupação de uma sala (`dataInicio`, `dataFim`, `numParticipantes`, `finalidade`, `estado`).
-  * **Atributos e Operações:** O booleano `isAtividadeLetiva` distingue aulas/avaliações (que gozam de prioridade letiva e cancelam reservas não letivas sobrepostas), enquanto `confirmada` e `confirmarCheckIn()` controlam a janela obrigatória de confirmação até 45 minutos antes do início. A operação `cancelar()` valida a antecedência mínima de 24 horas.
+ 
+- **`ReservaEspaco`:** Centraliza o pedido e o ciclo de vida da ocupação de uma sala (`dataInicio`, `dataFim`, `numParticipantes`, `finalidade`, `tipo`, `estado`).
+  * **Atributos e Operações:** O atributo `tipo` (`TipoReserva`: `NORMAL`, `LETIVA` ou `EXAME`) distingue as reservas com prioridade: atividades letivas cancelam reservas não letivas sobrepostas e, em fim de semestre, as reservas de exame prevalecem sobre as restantes e sobre as ocorrências recorrentes. A operação `confirmarCheckIn()` permite confirmar a utilização a partir de 45 minutos antes do início, passando o estado a `CONFIRMADA`. A operação `cancelar()` valida a antecedência mínima de 24 horas.
   * **Associações:** Liga cada reserva a exatamente `1` `Utilizador` (`efetua`) e a `1` `Espaco` (`alvo de`).
-* **`Recorrencia`:** Modela o agendamento periódico (`periodicidade` e `dataFimSemestre`). Mantém uma associação opcional (`0..1` para `1..*`) com `ReservaEspaco`: uma reserva pode ser pontual (`0`) ou pertencer a uma série recorrente que agrupa várias ocorrências (`1..*`) dentro do limite máximo de um semestre letivo.
-* **`RequisicaoEquipamento`:** Regista o empréstimo de material (`dataLevantamento`, `dataDevolucao`, `quantidade`, `estado` e `atrasoJustificado`). Relaciona `1` `Utilizador` com `1` `TipoEquipamento`.
-  * **Ligação Opcional a Reserva:** A associação `0..1` com `ReservaEspaco` permite que docentes e funcionários requisitem equipamento de forma isolada, enquanto a restrição associada (`{Se o requerente for Aluno, a ligação a ReservaEspaco é obrigatória (1)}`) impõe que os alunos associem sempre o material a uma reserva de sala.
-* **`Notificacao`:** Regista os alertas gerados pelo sistema (`mensagem`, `dataHora`, `lida`). Está ligada a `Utilizador` por **composição (`1` para `*`)**, uma vez que cada notificação pertence exclusivamente ao seu destinatário e não faz sentido existir sem ele.
+- **`Recorrencia`:** Modela o agendamento periódico semanal (`periodicidade` e `dataLimite`). Mantém uma associação opcional (`0..1` para `1..*`) com `ReservaEspaco`: uma reserva pode ser pontual (`0`) ou pertencer a uma série recorrente que agrupa várias ocorrências (`1..*`), cada uma com a sua própria reserva individual.
+- **`RequisicaoEquipamento`:** Regista o empréstimo de material (`quantidade`, `dataLevantamento`, `dataDevolucao` e `estado`). Relaciona `1` `Utilizador` com `1` `TipoEquipamento` (o tipo pedido) e, no levantamento, com as `UnidadeEquipamento` efetivamente entregues, de modo a registar na devolução o estado e os danos de cada unidade.
+  * **Ligação Opcional a Reserva:** A associação `0..1` com `ReservaEspaco` permite que docentes, funcionários e gestores requisitem equipamento de forma isolada, enquanto a restrição associada (`{Se o requerente for Aluno, a ligação a ReservaEspaco é obrigatória (1)}`) impõe que os alunos associem sempre o material a uma reserva de sala.
+- **`Notificacao`:** Regista os alertas gerados pelo sistema (`mensagem`, `dataHora`, `lida`), que são também enviados por email. Está ligada a `Utilizador` por **composição (`1` para `*`)**, uma vez que cada notificação pertence exclusivamente ao seu destinatário e não faz sentido existir sem ele.
 
 ---
 
