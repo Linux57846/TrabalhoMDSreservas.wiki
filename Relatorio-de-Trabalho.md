@@ -76,7 +76,7 @@
       <td><strong>AMB-08</strong></td>
       <td><em>"O equipamento pode ser requisitado de forma isolada ou associado à reserva de um espaço."</em> / <em>"As reservas feitas por docentes e funcionários em salas de reuniões são aprovadas automaticamente..."</em></td>
       <td><strong>Equipamento isolado vs. associado:</strong> A requisição isolada de equipamento requer sempre aprovação? E quando associado a uma reserva automática de sala de reuniões?</td>
-      <td>@@@@@@@As requisiçoes isoladas de equipamento ficam sempre no estado Pendente, aguardando aprovação do gestor do departamento proprietário do equipamento. As requisições de equipamento associadas a uma reserva de espaço com aprovação automática são aprovadas automaticamente apenas quando existem unidades suficientes disponíveis no período pretendido, caso não haja stock suficiente, o espaço mantém-se aprovado e a requisição de equipamento fica Pendente, notificando o utilizador. Já as requisições associadas a uma reserva Pendente acompanham o estado da reserva até à decisão sobre o espaço.@@@@@</td>
+      <td>@@@@@@Requisição isolada de equipamento fica sempre Pendente (aguarda aprovação do gestor). Equipamento associado a reserva com aprovação automática é aprovado automaticamente se houver unidades disponíveis (se não houver, mantém-se o espaço aprovado e o equipamento fica pendente/recusado com notificação). Equipamento associado a reserva Pendente segue o estado da reserva.@@@@@@</td>
     </tr>
   </tbody>
 </table>
