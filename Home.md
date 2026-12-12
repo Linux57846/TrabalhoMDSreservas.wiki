@@ -37,7 +37,7 @@
     <tr>
       <td><a href="Requisitos-de-Sistema"><strong>2. Requisitos de Sistema</strong></a></td>
       <td>Especificação detalhada dos requisitos funcionais e não funcionais do <em>backend</em>.</td>
-      <td align="center">🟡 a rever</td>
+      <td align="center">🟢 Feito</td>
     </tr>
     <tr>
       <td><a href="Diagrama-de-Use-Cases"><strong>3. Diagrama de Use Cases</strong></a></td>
@@ -47,7 +47,7 @@
     <tr>
       <td><a href="Descricao-Textual-Use-Cases"><strong>4. Descrição Textual dos Use Cases</strong></a></td>
       <td>Detalhe dos fluxos principal e alternativos, pré-condições e pós-condições de cada caso de uso.</td>
-      <td align="center">🟡 a rever</td>
+      <td align="center">🟢 Feito</td>
     </tr>
     <tr>
       <td><a href="Diagrama-de-Classes"><strong>5. Diagrama de Classes</strong></a></td>
@@ -57,7 +57,7 @@
     <tr>
       <td><a href="Relatorio-de-Trabalho"><strong>6. Relatório de Trabalho</strong></a></td>
       <td>Registo das decisões tomadas perante ambiguidades do enunciado e justificação dos requisitos e diagramas.</td>
-      <td align="center">🟡 Ongoing</td>
+      <td align="center">🟢 Feito</td>
     </tr>
   </tbody>
 </table>
