@@ -57,7 +57,7 @@
     <tr>
       <td><a href="Relatorio-de-Trabalho"><strong>6. Relatório de Trabalho</strong></a></td>
       <td>Registo das decisões tomadas perante ambiguidades do enunciado e justificação dos requisitos e diagramas.</td>
-      <td align="center">🟢 Feito</td>
+      <td align="center">🟡 REVER AMB8-/td>
     </tr>
   </tbody>
 </table>
