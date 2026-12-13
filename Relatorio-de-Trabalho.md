@@ -58,7 +58,7 @@
       <td><strong>AMB-05</strong></td>
       <td><em>"Deve também ser possível fazer reservas recorrentes, por exemplo todas as semanas no mesmo dia e hora, até uma determinada data."</em></td>
       <td><strong>Reservas recorrentes:</strong> Que periodicidades são suportadas, qual o limite máximo e como agir se uma das datas tiver conflito?</td>
-      <td> Cada ocorrência é uma reserva individual semanal. Ocorrências em conflito são rejeitadas; as restantes são criadas.no fim do semestre os exames prevalecem nas resevas.</td>
+      <td>Cada ocorrência é uma reserva individual semanal. Ocorrências em conflito são rejeitadas; as restantes são criadas. No fim do semestre, os exames prevalecem nas reservas.</td>
     </tr>
     <tr>
       <td><strong>AMB-06</strong></td>
@@ -70,13 +70,13 @@
       <td><strong>AMB-07</strong></td>
       <td><em>"Os alunos apenas podem reservar alguns espaços e têm um limite de horas de reserva por semana."</em></td>
       <td><strong>Restrições dos alunos:</strong> Qual o critério que define os espaços acessíveis a alunos, qual o limite semanal de horas e se podem requisitar equipamento?</td>
-      <td>Alunos só requisitam equipamento associado a uma reserva de espaço. As reservas de alunos exigem sempre aprovação do gestor.A</td>
+      <td>Alunos só requisitam equipamento associado a uma reserva de espaço. As reservas de alunos exigem sempre aprovação do gestor.</td>
     </tr>
     <tr>
       <td><strong>AMB-08</strong></td>
       <td><em>"O equipamento pode ser requisitado de forma isolada ou associado à reserva de um espaço."</em> / <em>"As reservas feitas por docentes e funcionários em salas de reuniões são aprovadas automaticamente..."</em></td>
       <td><strong>Equipamento isolado vs. associado:</strong> A requisição isolada de equipamento requer sempre aprovação? E quando associado a uma reserva automática de sala de reuniões?</td>
-   <td>No pedido, o utilizador escolhe se o equipamento fica associado à reserva do espaço (reserva unificada) ou se é requisitado isoladamente. Isolada: fica sempre Pendente e é decidida pelo gestor do departamento do equipamento. Associada: acompanha o estado da reserva (aprovada, rejeitada ou cancelada); se a reserva for aprovada automaticamente e houver unidades, o equipamento é aprovado automaticamente, e se não houver a reserva mantém-se e o equipamento é recusado, com notificação.</td>
+  <td>O utilizador escolhe se o equipamento fica associado à reserva do espaço ou se é requisitado isoladamente. Isolada: fica sempre Pendente (decide o gestor). Associada: acompanha o estado da reserva e é aprovada automaticamente se esta o for e houver unidades; se não houver, o equipamento é recusado com notificação e a reserva mantém-se.</td>
     </tr>
   </tbody>
 </table>
