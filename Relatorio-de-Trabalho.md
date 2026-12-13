@@ -59,7 +59,6 @@
       <td><em>"Deve também ser possível fazer reservas recorrentes, por exemplo todas as semanas no mesmo dia e hora, até uma determinada data."</em></td>
       <td><strong>Reservas recorrentes:</strong> Que periodicidades são suportadas, qual o limite máximo e como agir se uma das datas tiver conflito?</td>
       <td>Apenas periodicidade semanal, até uma data limite dentro do semestre. Cada ocorrência é uma reserva individual; as ocorrências em conflito são rejeitadas e as restantes criadas. No fim do semestre, os exames prevalecem nas reservas.</td>
-AMB-07:
     </tr>
     <tr>
       <td><strong>AMB-06</strong></td>
