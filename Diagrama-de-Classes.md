@@ -1,5 +1,5 @@
 
-<img width="900" height="475" alt="image" src="https://github.com/user-attachments/assets/a8f1b76c-39c7-40a2-b453-a407d78de0cd" />
+<img width="2620" height="2023" alt="Diagrama-de-Classes" src="https://github.com/user-attachments/assets/cd1d4265-bb05-4b2e-891f-0e3135d05806" />
 
 
 # Análise Textual do Diagrama de Classes
