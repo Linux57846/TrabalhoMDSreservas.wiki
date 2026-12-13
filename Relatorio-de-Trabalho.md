@@ -180,5 +180,6 @@ pelos quais são responsáveis, bem como consultar o histórico e a taxa de ocup
 </p>
 
 # Conclusão
-O trabalho desenvolvido permitiu especificar o backend do sistema reservas@UÉvora, uma plataforma com regras claras para espaços, equipamentos, perfis de utilizador, aprovações e indisponibilidades.
-A identificação e resolução das ambiguidades do enunciado (AMB-01 a AMB-19) foi determinante para garantir a coerência e rastreabilidade entre os requisitos de utilizador, os requisitos funcionais e não funcionais, os casos de uso e o diagrama de classes, assegurando o controlo de conflitos, prioridades letivas, penalizações e histórico de utilização.
+O desenvolvimento deste trabalho permitiu especificar o sistema **reservas@UÉvora**, definindo os requisitos necessários para a gestão de reservas de espaços e equipamentos da Universidade de Évora. Ao longo do projeto, foram identificadas e analisadas as principais funcionalidades, os diferentes perfis de utilizadores e as regras de negócio do sistema.
+
+A identificação e resolução das ambiguidades do enunciado permitiu tomar decisões importantes e garantir a coerência entre os requisitos, os diagramas e as descrições dos casos de uso. Desta forma, foi construída uma especificação que servirá de base para uma futura implementação do sistema.
