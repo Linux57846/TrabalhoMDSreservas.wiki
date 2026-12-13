@@ -176,7 +176,7 @@ pelos quais são responsáveis, bem como consultar o histórico e a taxa de ocup
   </tbody>
 </table>
 <p>
-  A resolução destas ambiguidades permite fixar critérios objetivos para pontos que estavam omissos ou pouco claros no enunciado inicial. As decisões aqui tomadas servem de base direta para os próximos capítulos — nomeadamente a especificação de **Requisitos de Utilizador** e de **Requisitos de Sistema** —, onde estas regras de negócio (como prazos de confirmação e cancelamento, limites anuais, prioridades letivas e penalizações) passam a ser formalizadas. Desta forma, garante-se que toda a especificação, incluindo a modelação posterior em UML (Diagrama de Casos de Uso e Diagrama de Classes), mantém coerência e rastreabilidade do início ao fim.
+  A resolução destas ambiguidades permite fixar critérios objetivos para pontos que estavam omissos ou pouco claros no enunciado inicial. As decisões aqui tomadas servem de base direta para os próximos capítulos — nomeadamente a especificação de **Requisitos de Utilizador** e de **Requisitos de Sistema** —, onde estas regras de negócio (como prazos de confirmação e cancelamento, limites semanais, prioridades letivas e penalizações) passam a ser formalizadas. Desta forma, garante-se que toda a especificação, incluindo a modelação posterior em UML (Diagrama de Casos de Uso e Diagrama de Classes), mantém coerência e rastreabilidade do início ao fim.
  
 </p>
 
