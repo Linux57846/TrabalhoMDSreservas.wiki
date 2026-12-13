@@ -58,7 +58,8 @@
       <td><strong>AMB-05</strong></td>
       <td><em>"Deve também ser possível fazer reservas recorrentes, por exemplo todas as semanas no mesmo dia e hora, até uma determinada data."</em></td>
       <td><strong>Reservas recorrentes:</strong> Que periodicidades são suportadas, qual o limite máximo e como agir se uma das datas tiver conflito?</td>
-      <td>Cada ocorrência é uma reserva individual semanal. Ocorrências em conflito são rejeitadas; as restantes são criadas. No fim do semestre, os exames prevalecem nas reservas.</td>
+      <td>Apenas periodicidade semanal, até uma data limite dentro do semestre. Cada ocorrência é uma reserva individual; as ocorrências em conflito são rejeitadas e as restantes criadas. No fim do semestre, os exames prevalecem nas reservas.</td>
+AMB-07:
     </tr>
     <tr>
       <td><strong>AMB-06</strong></td>
@@ -70,7 +71,7 @@
       <td><strong>AMB-07</strong></td>
       <td><em>"Os alunos apenas podem reservar alguns espaços e têm um limite de horas de reserva por semana."</em></td>
       <td><strong>Restrições dos alunos:</strong> Qual o critério que define os espaços acessíveis a alunos, qual o limite semanal de horas e se podem requisitar equipamento?</td>
-      <td>Alunos só requisitam equipamento associado a uma reserva de espaço. As reservas de alunos exigem sempre aprovação do gestor.</td>
+      <td>Cada espaço indica se é reservável por alunos (definido pelo gestor) e o limite semanal de horas é parametrizável. As reservas de alunos exigem sempre aprovação do gestor, e só requisitam equipamento associado a uma reserva de espaço.</td>
     </tr>
     <tr>
       <td><strong>AMB-08</strong></td>
