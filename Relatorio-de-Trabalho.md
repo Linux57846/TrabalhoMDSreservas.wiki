@@ -180,5 +180,5 @@ pelos quais são responsáveis, bem como consultar o histórico e a taxa de ocup
 </p>
 
 # Conclusão
-O trabalho desenvolvido permitiu especificar o backend do sistema reservas@UÉvora, substituindo a gestão manual por correio eletrónico e folhas de cálculo por uma plataforma centralizada com regras claras para espaços, equipamentos, perfis de utilizador, aprovações e indisponibilidades.
+O trabalho desenvolvido permitiu especificar o backend do sistema reservas@UÉvora, uma plataforma com regras claras para espaços, equipamentos, perfis de utilizador, aprovações e indisponibilidades.
 A identificação e resolução das ambiguidades do enunciado (AMB-01 a AMB-19) foi determinante para garantir a coerência e rastreabilidade entre os requisitos de utilizador, os requisitos funcionais e não funcionais, os casos de uso e o diagrama de classes, assegurando o controlo de conflitos, prioridades letivas, penalizações e histórico de utilização.Como trabalho futuro, resta concluir a revisão final das secções pendentes na Wiki para assegurar o total alinhamento entre todos os artefactos e avançar para a implementação da API REST, da base de dados relacional e dos respetivos testes de validação.
