@@ -1,7 +1,6 @@
 <h2>🔍 Análise de Ambiguidades e Decisões de Projeto</h2>
 <p>
   A tabela seguinte apresenta os excertos do enunciado do sistema <strong>reservas@UÉvora</strong> onde foram identificadas ambiguidades ou pontos em aberto, acompanhados da respetiva questão e da decisão adotada pela equipa. É assinalado um id para cada, de maneira a cruzar esta informação com outros pontos do trabalho.
-  Foi deixada espaços em vazio na tabela para discussão e decisão com colegas.
   <h3> No contexto deste trabalho de MDS, uma ambiguidade ocorre sempre que um enunciado escrito em linguagem natural admite mais do que uma interpretação válida, ou deixa regras de negócio incompletas ou omissas, impedindo que o sistema seja implementado de forma inequívoca sem que o engenheiro de software tome uma decisão. </h3>
 </p>
 
