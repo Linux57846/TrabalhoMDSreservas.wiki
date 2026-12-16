@@ -31,12 +31,12 @@ O utilizador (aluno, docente ou funcionário) deve poder registar-se com o seu e
     </tr>
     <tr>
       <td><strong>RU04</strong></td>
-      <td><strong>~~REGRAS~~ RESERVAS PONTUAIS</strong> - O utilizador deve poder submeter pedidos de reserva pontuais para um espaço, indicando data, hora de início e de fim, finalidade e número previsto de participantes (que não pode exceder a lotação máxima do espaço), podendo submeter pedidos mesmo existindo outros pedidos pendentes para o mesmo horário.</td>
+      <td><strong><s>REGRAS</s> RESERVAS PONTUAIS</strong> - O utilizador deve poder submeter pedidos de reserva pontuais para um espaço, indicando data, hora de início e de fim, finalidade e número previsto de participantes (que não pode exceder a lotação máxima do espaço), podendo submeter pedidos mesmo existindo outros pedidos pendentes para o mesmo horário.</td>
       <td align="center"><code>AMB-06</code>, <code>AMB-09</code></td>
     </tr>
     <tr>
       <td><strong>RU05</strong></td>
-      <td><strong>~~REGRAS~~ RESERVAS RECORRENTES</strong> - O utilizador deve poder submeter pedidos de reserva recorrentes semanais até uma data limite, sendo criada uma reserva individual para cada ocorrência livre e rejeitadas apenas as ocorrências em conflito, prevalecendo os exames no final do semestre.</td>
+      <td><strong><s>REGRAS</s> RESERVAS RECORRENTES</strong> - O utilizador deve poder submeter pedidos de reserva recorrentes semanais até uma data limite, sendo criada uma reserva individual para cada ocorrência livre e rejeitadas apenas as ocorrências em conflito, prevalecendo os exames no final do semestre.</td>
       <td align="center"><code>AMB-05</code></td>
     </tr>
     <tr>
