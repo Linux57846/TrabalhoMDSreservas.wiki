@@ -4,6 +4,11 @@
 -->
 <img width="900" alt="Diagrama de Classes" src="https://github.com/user-attachments/assets/cd1d4265-bb05-4b2e-891f-0e3135d05806" />
 
+Diagrama actualizado (16/12/2026
+<img width="2217" height="1115" alt="diagramaClasses" src="https://github.com/user-attachments/assets/c176b730-4ec6-47e1-bd77-c896fdf85f53" />
+):
+
+
 
 # Análise Textual do Diagrama de Classes
 
