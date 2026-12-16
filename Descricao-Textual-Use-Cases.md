@@ -13,7 +13,7 @@ Cada descrição textual aqui é composta por:
 
 ## UC01 — Controlo de Acesso (Autenticar)
 
-**Ator Principal:** Sistema (invocado via `<<include>>` por UC03, UC04, UC09, UC10, UC11 e UC15)
+**Ator Principal:** Sistema (invocado via `<<include>>` por UC03, UC04, UC07, UC08, UC09, UC10, UC11, UC12, UC13, UC14, UC15 e UC17)
 **Atores Secundários:** Utilizador, Administrador
 **Pré-condições:** O utilizador ou administrador possui uma conta registada e ativa no sistema.
 
@@ -26,7 +26,7 @@ Cada descrição textual aqui é composta por:
 * **1a. O utilizador (Aluno, Docente ou Funcionário) ainda não tem conta:**
   1. O utilizador opta por registar-se e indica o nome, o email institucional, o perfil e a palavra-passe.
   2. O sistema valida o email institucional e verifica que ainda não está registado.
-  3. O sistema cria a conta (guardando a palavra-passe sob a forma de hash) e regressa ao passo 1.
+  3. O sistema cria a conta e regressa ao passo 1.
 * **1b. Email não institucional ou já registado:**
   O sistema recusa o registo, indica o motivo e regressa ao passo 1a.
 * **3a. Credenciais inválidas ou conta inexistente:**
