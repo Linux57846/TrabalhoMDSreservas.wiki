@@ -55,7 +55,7 @@
     </tr>
     <tr>
       <td><strong>RF06</strong></td>
-      <td><strong>REMOÇÃO LÓGICA DE ESPAÇOS.</strong><br>O sistema deve implementar remoção lógica de espaços, alterando o respetivo estado para <em>Inativo</em>, ocultando-os das pesquisas e preservando o histórico de reservas.</td>
+      <td><strong>REMOÇÃO LÓGICA DE ESPAÇOS (add E EQUIPAMENTOS).</strong><br>O sistema deve implementar remoção lógica de espaços e equipamentos alterando o respetivo estado para <em>Inativo</em>, ocultando-os das pesquisas e preservando o histórico de reservas.</td>
       <td align="center"><code>RU16</code>, <code>AMB-01</code></td>
     </tr>
     <tr>
