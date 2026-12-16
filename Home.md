@@ -46,7 +46,7 @@
     </tr>
     <tr>
       <td><a href="Descricao-Textual-Use-Cases"><strong>4. Descrição Textual dos Use Cases</strong></a></td>
-      <td>Detalhe dos fluxos principal e alternativos, pré-condições e pós-condições de cada caso de uso.</td>
+      <td>Detalhe das pré-condições, cenário principal de sucesso e extensões de cada caso de uso.</td>
       <td align="center">🟢 Feito</td>
     </tr>
     <tr>
