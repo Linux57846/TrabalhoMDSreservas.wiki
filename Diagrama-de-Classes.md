@@ -2,7 +2,7 @@
 <img width="900" alt="Diagrama de Classes (Versão inicial)" src="https://github.com/user-attachments/assets/cd1d4265-bb05-4b2e-891f-0e3135d05806" />
 
 ### Versão atualizada (16/12/2026)
-<img width="900" height="90" alt="Diagrama de Classes (Atualizado)" src="https://github.com/user-attachments/assets/c176b730-4ec6-47e1-bd77-c896fdf85f53" />
+<img width="1000" height="900" alt="Diagrama de Classes (Atualizado)" src="https://github.com/user-attachments/assets/c176b730-4ec6-47e1-bd77-c896fdf85f53" />
 
 # Análise Textual do Diagrama de Classes
 
