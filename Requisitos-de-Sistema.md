@@ -55,13 +55,13 @@
     </tr>
     <tr>
       <td><strong>RF06</strong></td>
-      <td><strong>REMOÇÃO LÓGICA DE ESPAÇOS (add E EQUIPAMENTOS).</strong><br>O sistema deve implementar remoção lógica de espaços e equipamentos alterando o respetivo estado para <em>Inativo</em>, ocultando-os das pesquisas e preservando o histórico de reservas.</td>
-      <td align="center"><code>RU16</code>, <code>AMB-01</code></td>
+      <td><strong>REMOÇÃO LÓGICA DE ESPAÇOS E EQUIPAMENTOS.</strong><br>O sistema deve implementar remoção lógica de espaços e tipos de equipamento, alterando o respetivo estado para <em>Inativo</em>, ocultando-os das pesquisas e preservando o histórico de reservas e requisições.</td>
+      <td align="center"><code>RU16</code>, <code>RU17</code>, <code>AMB-01</code>, <code>AMB-02</code></td>
     </tr>
     <tr>
       <td><strong>RF07</strong></td>
-      <td><strong>BLOQUEIO DE DESATIVAÇÃO COM RESERVAS FUTURAS.</strong><br>O sistema deve impedir a desativação de um espaço caso existam reservas futuras nos estados <em>Pendente</em> ou <em>Aprovada</em>, exigindo que o gestor as trate previamente.</td>
-      <td align="center"><code>RU16</code>, <code>AMB-01</code>, <code>AMB-17</code></td>
+      <td><strong>BLOQUEIO DE DESATIVAÇÃO COM RESERVAS OU REQUISIÇÕES FUTURAS.</strong><br>O sistema deve impedir a desativação de um espaço ou tipo de equipamento caso existam reservas ou requisições futuras nos estados <em>Pendente</em> ou <em>Aprovada</em>, exigindo que o gestor as trate previamente.</td>
+      <td align="center"><code>RU16</code>, <code>RU17</code>, <code>AMB-01</code>, <code>AMB-17</code></td>
     </tr>
     <tr>
       <td><strong>RF08</strong></td>
@@ -197,12 +197,12 @@
     </tr>
     <tr>
       <td><strong>RF24</strong></td>
-      <td><strong>CONFIRMAÇÃO DE UTILIZAÇÃO (CHECK-IN).</strong><br>O sistema deve permitir ao utilizador confirmar a utilização do espaço (<em>check-in</em>) a partir de 45 minutos antes da hora de início da reserva, transitando o estado da reserva de <em>Aprovada</em> para <em>Confirmada</em>.</td>
+      <td><strong>CONFIRMAÇÃO DE UTILIZAÇÃO (CHECK-IN).</strong><br>O sistema deve permitir ao utilizador confirmar a utilização do espaço (<em>check-in</em>) desde 45 minutos antes até à hora de início da reserva, transitando o estado da reserva de <em>Aprovada</em> para <em>Confirmada</em>.</td>
       <td align="center"><code>RU08</code>, <code>AMB-14</code></td>
     </tr>
     <tr>
       <td><strong>RF25</strong></td>
-      <td><strong>LIBERTAÇÃO AUTOMÁTICA POR FALTA DE CHECK-IN.</strong><br>O sistema deve executar um processo automático que, terminada a janela de confirmação sem registo de <em>check-in</em>, liberta o espaço reservado e altera o estado da reserva para <em>Não comparência</em>.</td>
+      <td><strong>LIBERTAÇÃO AUTOMÁTICA POR FALTA DE CHECK-IN.</strong><br>O sistema deve executar um processo automático que, ultrapassada a hora de início da reserva sem registo de <em>check-in</em>, liberta o espaço reservado e altera o estado da reserva para <em>Não comparência</em>.</td>
       <td align="center"><code>RU08</code>, <code>AMB-14</code></td>
     </tr>
     <tr>
@@ -297,7 +297,7 @@
     <tr>
       <td><strong>RNF04</strong></td>
       <td><strong>Persistência e Auditoria</strong></td>
-      <td><strong>BASE DE DADOS RELACIONAL E PRESERVAÇÃO DE HISTÓRICO.</strong><br>Todos os dados de reservas, devoluções, danos, penalizações e notificações devem ser armazenados de forma persistente numa base de dados relacional, preservando integralmente o histórico mesmo após desativação lógica de espaços.</td>
+      <td><strong>BASE DE DADOS RELACIONAL E PRESERVAÇÃO DE HISTÓRICO.</strong><br>Todos os dados de reservas, devoluções, danos, penalizações e notificações devem ser armazenados de forma persistente numa base de dados relacional, preservando integralmente o histórico mesmo após desativação lógica de espaços e equipamentos.</td>
     </tr>
     <tr>
       <td><strong>RNF05</strong></td>
