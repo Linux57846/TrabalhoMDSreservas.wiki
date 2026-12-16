@@ -89,6 +89,7 @@
     </tr>
   </tbody>
 </table>
+https://education.github.com/git-cheat-sheet-education.pdf
 <p><strong>Docente / Membro Convidado:</strong> <code>pds@uevora.pt</code></p>
 
 <h2>📅 Datas Importantes (1.ª Parte)</h2>
