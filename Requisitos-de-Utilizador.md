@@ -15,8 +15,7 @@
   <tbody>
     <tr>
       <td><strong>RU01</strong></td>
-      <td><strong>REGISTO E AUTENTICAÇÃO</strong> - 
-O utilizador (aluno, docente ou funcionário) deve poder registar-se com o seu email institucional e respetivo perfil, e autenticar-se através de email e palavra-passe para aceder às funcionalidades permitidas.</td>
+      <td><strong>REGISTO E AUTENTICAÇÃO</strong> - O utilizador (aluno, docente ou funcionário) deve poder registar-se com o seu email institucional e respetivo perfil, e autenticar-se através de email e palavra-passe para aceder às funcionalidades permitidas.</td>
       <td align="center"><code>AMB-11</code>, <code>AMB-12</code></td>
     </tr>
     <tr>
@@ -31,17 +30,17 @@ O utilizador (aluno, docente ou funcionário) deve poder registar-se com o seu e
     </tr>
     <tr>
       <td><strong>RU04</strong></td>
-      <td><strong><s>REGRAS</s> RESERVAS PONTUAIS</strong> - O utilizador deve poder submeter pedidos de reserva pontuais para um espaço, indicando data, hora de início e de fim, finalidade e número previsto de participantes (que não pode exceder a lotação máxima do espaço), podendo submeter pedidos mesmo existindo outros pedidos pendentes para o mesmo horário.</td>
+      <td><strong>RESERVAS PONTUAIS</strong> - O utilizador deve poder submeter pedidos de reserva pontuais para um espaço, indicando data, hora de início e de fim, finalidade e número previsto de participantes (que não pode exceder a lotação máxima do espaço), podendo submeter pedidos mesmo existindo outros pedidos pendentes para o mesmo horário.</td>
       <td align="center"><code>AMB-06</code>, <code>AMB-09</code></td>
     </tr>
     <tr>
       <td><strong>RU05</strong></td>
-      <td><strong><s>REGRAS</s> RESERVAS RECORRENTES</strong> - O utilizador deve poder submeter pedidos de reserva recorrentes semanais até uma data limite, sendo criada uma reserva individual para cada ocorrência livre e rejeitadas apenas as ocorrências em conflito, prevalecendo os exames no final do semestre.</td>
+      <td><strong>RESERVAS RECORRENTES</strong> - O utilizador deve poder submeter pedidos de reserva recorrentes semanais até uma data limite, sendo criada uma reserva individual para cada ocorrência livre e rejeitadas apenas as ocorrências em conflito, prevalecendo os exames no final do semestre.</td>
       <td align="center"><code>AMB-05</code></td>
     </tr>
     <tr>
       <td><strong>RU06</strong></td>
-      <td><strong>REQUESICAO DE EQUIPAMENTOS</strong> - O utilizador deve poder requisitar equipamentos de forma isolada (sujeito a aprovação do gestor do departamento) ou associados à reserva de um espaço (acompanhando o estado da reserva associada).</td>
+      <td><strong>REQUISIÇÃO DE EQUIPAMENTOS</strong> - O utilizador deve poder requisitar equipamentos de forma isolada (sujeito a aprovação do gestor do departamento) ou associados à reserva de um espaço (acompanhando o estado da reserva associada).</td>
       <td align="center"><code>AMB-08</code></td>
     </tr>
     <tr>
@@ -51,7 +50,7 @@ O utilizador (aluno, docente ou funcionário) deve poder registar-se com o seu e
     </tr>
     <tr>
       <td><strong>RU08</strong></td>
-      <td><strong>CONFIRMAÇAO DE UTILIZAÇAO</strong> - O utilizador deve poder confirmar a utilização do espaço (<em>check-in</em>) 45 minutos antes do início da reserva, evitando a libertação automática e o registo de não comparência (sendo que duas não comparências consecutivas não justificadas bloqueiam novas reservas durante 30 dias, duplicando esse prazo em reincidências).</td>
+      <td><strong>CONFIRMAÇÃO DE UTILIZAÇÃO</strong> - O utilizador deve poder confirmar a utilização do espaço (<em>check-in</em>) desde 45 minutos antes até à hora de início da reserva, evitando a libertação automática e o registo de não comparência (sendo que duas não comparências consecutivas não justificadas bloqueiam novas reservas durante 30 dias, duplicando esse prazo em reincidências).</td>
       <td align="center"><code>AMB-14</code>, <code>AMB-15</code></td>
     </tr>
     <tr>
@@ -102,7 +101,7 @@ O utilizador (aluno, docente ou funcionário) deve poder registar-se com o seu e
   <tbody>
     <tr>
       <td><strong>RU13</strong></td>
-      <td><strong>APROVAÇÃO AUTOMATICA</strong> - O docente ou funcionário deve obter aprovação automática ao reservar salas de reuniões disponíveis, bem como aprovação automática para o equipamento associado a essa reserva caso existam unidades disponíveis.</td>
+      <td><strong>APROVAÇÃO AUTOMÁTICA</strong> - O docente ou funcionário deve obter aprovação automática ao reservar salas de reuniões disponíveis, bem como aprovação automática para o equipamento associado a essa reserva caso existam unidades disponíveis.</td>
       <td align="center"><code>AMB-08</code>, <code>AMB-12</code></td>
     </tr>
     <tr>
@@ -135,7 +134,7 @@ O utilizador (aluno, docente ou funcionário) deve poder registar-se com o seu e
     </tr>
     <tr>
       <td><strong>RU17</strong></td>
-      <td><strong>GESTÃO DE EQUIPAMENTOS</strong> - O gestor deve poder criar, editar e gerir o inventário de tipos de equipamento requisitável pertencentes ao seu departamento ou serviço, retirando do stock disponível as unidades danificadas até que sejam reparadas.</td>
+      <td><strong>GESTÃO DE EQUIPAMENTOS</strong> - O gestor deve poder criar, editar, desativar logicamente (quando sem requisições futuras) e gerir o inventário de tipos de equipamento requisitável pertencentes ao seu departamento ou serviço, retirando do stock disponível as unidades danificadas até que sejam reparadas.</td>
       <td align="center"><code>AMB-02</code>, <code>AMB-03</code></td>
     </tr>
     <tr>
