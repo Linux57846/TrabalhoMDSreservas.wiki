@@ -11,7 +11,7 @@
 
 <h2>📌 Sobre o Projeto</h2>
 <p>
-    sistema <strong>reservas@UÉvora</strong> (Versão 1.0) tem como objetivo substituir o atual processo manual baseado em correio eletrónico e folhas de cálculo por uma plataforma centralizada de <em>backend</em> para a comunidade académica da Universidade de Évora.
+  O sistema <strong>reservas@UÉvora</strong> (Versão 1.0) tem como objetivo substituir o atual processo manual baseado em correio eletrónico e folhas de cálculo por uma plataforma centralizada de <em>backend</em> para a comunidade académica da Universidade de Évora.
 </p>
 <p>
   O sistema permite gerir e reservar espaços físicos (salas de aula, laboratórios, auditórios e salas de reuniões) e equipamentos (portáteis, projetores, câmaras e microfones), eliminando sobreposições de reservas e assegurando o controlo de disponibilidade, aprovações, levantamentos, devoluções e períodos de manutenção.
