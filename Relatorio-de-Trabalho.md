@@ -1,8 +1,10 @@
 <h2>🔍 Análise de Ambiguidades e Decisões de Projeto</h2>
 <p>
-  A tabela seguinte apresenta os excertos do enunciado do sistema <strong>reservas@UÉvora</strong> onde foram identificadas ambiguidades ou pontos em aberto, acompanhados da respetiva questão e da decisão adotada pela equipa. É assinalado um id para cada, de maneira a cruzar esta informação com outros pontos do trabalho.
-  <h3> No contexto deste trabalho de MDS, uma ambiguidade ocorre sempre que um enunciado escrito em linguagem natural admite mais do que uma interpretação válida, ou deixa regras de negócio incompletas ou omissas, impedindo que o sistema seja implementado de forma inequívoca sem que o engenheiro de software tome uma decisão. </h3>
+  A tabela seguinte apresenta os excertos do enunciado do sistema <strong>reservas@UÉvora</strong> onde foram identificadas ambiguidades ou pontos em aberto, acompanhados da respetiva questão e da decisão adotada pela equipa. É assinalado um ID para cada uma, de modo a cruzar esta informação com os restantes capítulos do trabalho.
 </p>
+<blockquote>
+  No contexto deste trabalho de MDS, uma ambiguidade ocorre sempre que um enunciado escrito em linguagem natural admite mais do que uma interpretação válida, ou deixa regras de negócio incompletas ou omissas, impedindo que o sistema seja implementado de forma inequívoca sem que o engenheiro de software tome uma decisão.
+</blockquote>
 
 <h3>1. Gestão de Espaços e Equipamentos</h3>
 <table>
@@ -25,7 +27,7 @@
       <td><strong>AMB-02</strong></td>
       <td><em>"Para cada tipo de equipamento deve ser indicada a quantidade existente."</em> / <em>"Na devolução, deve ser possível registar o estado do equipamento e eventuais danos."</em></td>
       <td><strong>Quantidade vs. unidade:</strong> Como controlar unidades individuais danificadas se o registo inicial é feito apenas por quantidade total do tipo de equipamento?</td>
-      <td>Se o equimpamento estiver danificado sai da quantidade ou do stock ate ser reparado.</td>
+      <td>Separa-se o tipo de equipamento (catálogo) das suas unidades físicas individuais. Sempre que uma unidade fica danificada ou em manutenção, é retirada automaticamente do stock operacional disponível até ser reparada.</td>
     </tr>
     <tr>
       <td><strong>AMB-03</strong></td>
@@ -37,7 +39,7 @@
       <td><strong>AMB-04</strong></td>
       <td><em>"Os utilizadores devem conseguir pesquisar espaços disponíveis num determinado dia e hora, podendo filtrar por edifício, tipo de espaço, lotação mínima e equipamento existente."</em></td>
       <td><strong>Pesquisa de equipamento:</strong> O enunciado apenas menciona pesquisa de espaços; como pesquisar a disponibilidade de equipamento requisitável?</td>
-      <td>Permiter tambem pesquisar equipammento disponivel da mesma forma que a requisao dos espacos.</td>
+      <td>Permitir também pesquisar equipamento disponível da mesma forma que a pesquisa de espaços (por data, intervalo horário, categoria e departamento).</td>
     </tr>
   </tbody>
 </table>
@@ -75,7 +77,7 @@
       <td><strong>AMB-08</strong></td>
       <td><em>"O equipamento pode ser requisitado de forma isolada ou associado à reserva de um espaço."</em> / <em>"As reservas feitas por docentes e funcionários em salas de reuniões são aprovadas automaticamente..."</em></td>
       <td><strong>Equipamento isolado vs. associado:</strong> A requisição isolada de equipamento requer sempre aprovação? E quando associado a uma reserva automática de sala de reuniões?</td>
-  <td>O utilizador escolhe se o equipamento fica associado à reserva do espaço ou se é requisitado isoladamente. Isolada: fica sempre Pendente (decide o gestor). Associada: acompanha o estado da reserva e é aprovada automaticamente se esta o for e houver unidades; se não houver, o equipamento é recusado com notificação e a reserva mantém-se.</td>
+      <td>O utilizador escolhe se o equipamento fica associado à reserva do espaço ou se é requisitado isoladamente. Isolada: fica sempre Pendente (decide o gestor). Associada: acompanha o estado da reserva e é aprovada automaticamente se esta o for e houver unidades; se não houver, o equipamento é recusado com notificação e a reserva mantém-se.</td>
     </tr>
   </tbody>
 </table>
@@ -113,7 +115,7 @@
       <td><strong>AMB-12</strong></td>
       <td><em>"As reservas feitas por docentes e funcionários em salas de reuniões são aprovadas automaticamente, desde que o espaço esteja disponível. As restantes reservas devem ser aprovadas pelo gestor..."</em></td>
       <td><strong>Gestor a fazer reservas:</strong> Um gestor pode também efetuar reservas em nome próprio (como docente ou funcionário)?</td>
-      <td>Sim, o gestor tem também as permissões de docente/funcionário. Reservas em salas de reuniões seguem a regra automática; nas restantes, se o espaço for do seu departamento, a aprovação é automática; caso contrário, aprova o gestor responsável</td>
+      <td>Sim, o gestor tem também as permissões de docente/funcionário. Reservas em salas de reuniões seguem a regra automática; nas restantes, se o espaço for do seu departamento, a aprovação é automática; caso contrário, aprova o gestor responsável.</td>
     </tr>
   </tbody>
 </table>
@@ -139,13 +141,13 @@
       <td><strong>AMB-14</strong></td>
       <td><em>"No início de cada reserva, o utilizador deve confirmar a utilização do espaço. As reservas que não sejam confirmadas são libertadas de forma automática e ficam registadas como não comparência."</em></td>
       <td><strong>Janela de confirmação (<em>check-in</em>):</strong> Qual é a janela temporal de tolerância para confirmar a utilização antes de ser registada não comparência?</td>
-      <td>Confirmação possível de 45 min antes do início. Passada a janela, a reserva é libertada e registada como-- Não comparência.</td>
+      <td>Confirmação possível a partir de 45 minutos antes até à hora de início da reserva. Passada a janela sem confirmação, a reserva é libertada automaticamente e registada como <em>Não comparência</em>.</td>
     </tr>
     <tr>
       <td><strong>AMB-15</strong></td>
       <td><em>"Utilizadores com várias não comparências ficam impedidos de fazer novas reservas durante algum tempo."</em></td>
       <td><strong>Penalização por não comparências:</strong> Quantas não comparências desencadeiam o bloqueio, em que janela temporal e qual a duração da penalização?</td>
-      <td>duas não comparências consecutivas nao justificadas, bloqueiam novas reservas durante 30 dias, e novas não comparência não justificadas duplicam esse tempo.</td>
+      <td>Duas não comparências consecutivas não justificadas (sendo eventuais justificações validadas administrativamente pelo gestor) bloqueiam novas reservas durante 30 dias; cada nova reincidência não justificada duplica a duração do bloqueio.</td>
     </tr>
     <tr>
       <td><strong>AMB-16</strong></td>
@@ -163,23 +165,25 @@
       <td><strong>AMB-18</strong></td>
       <td><em>"Pretende-se criar um sistema de backend..."</em> / <em>"...e os utilizadores afetados notificados."</em></td>
       <td><strong>Mecanismo de notificações:</strong> Sendo um sistema de <em>backend</em>, como são armazenadas e enviadas as notificações aos utilizadores?</td>
-      <td>As notificações são guardadas em um servidor proprio (destinatário, mensagem, data, lida) e de consulta interna. As notificações sao via email. </td>
+      <td>As notificações são guardadas num serviço próprio (destinatário, mensagem, data e estado de leitura) para consulta interna e enviadas também por e-mail.</td>
     </tr>
     <tr>
       <td><strong>AMB-19</strong></td>
-      <td><em>"Os gestores devem conseguir listar todas as reservas dos espaços
-pelos quais são responsáveis, bem como consultar o histórico e a taxa de ocupação de cada espaço."</em></td>
+      <td><em>"Os gestores devem conseguir listar todas as reservas dos espaços pelos quais são responsáveis, bem como consultar o histórico e a taxa de ocupação de cada espaço."</em></td>
       <td><strong>Cálculo da taxa de ocupação:</strong> Qual é a fórmula exata utilizada para calcular a taxa de ocupação de um espaço num determinado período?</td>
-      <td>Por dia Util, em que taxa = horas reservadas / horas disponíveis, onde reservadas = reservas Aprovadas/Confirmadas (exclui Canceladas e Não comparência) e disponíveis = horário de funcionamento (08:00–20:00) menos períodos de indisponibilidade.</td>
+      <td>Por dia útil, em que <code>taxa = horas reservadas / horas disponíveis</code>, onde <code>horas reservadas</code> corresponde às reservas Aprovadas e Confirmadas (excluindo Canceladas e Não comparência) e <code>horas disponíveis</code> corresponde ao horário de funcionamento (08:00–20:00) deduzido dos períodos de indisponibilidade.</td>
     </tr>
   </tbody>
 </table>
+
 <p>
-  A resolução destas ambiguidades permite fixar critérios objetivos para pontos que estavam omissos ou pouco claros no enunciado inicial. As decisões aqui tomadas servem de base direta para os próximos capítulos — nomeadamente a especificação de **Requisitos de Utilizador** e de **Requisitos de Sistema** —, onde estas regras de negócio (como prazos de confirmação e cancelamento, limites semanais, prioridades letivas e penalizações) passam a ser formalizadas. Desta forma, garante-se que toda a especificação, incluindo a modelação posterior em UML (Diagrama de Casos de Uso e Diagrama de Classes), mantém coerência e rastreabilidade do início ao fim.
- 
+  A resolução destas ambiguidades permite fixar critérios objetivos para pontos que estavam omissos ou pouco claros no enunciado inicial. As decisões aqui tomadas servem de base direta para os próximos capítulos — nomeadamente a especificação de <strong>Requisitos de Utilizador</strong> e de <strong>Requisitos de Sistema</strong> —, onde estas regras de negócio (como prazos de confirmação e cancelamento, limites semanais, prioridades letivas e penalizações) passam a ser formalizadas. Desta forma, garante-se que toda a especificação, incluindo a modelação posterior em UML (Diagrama de Casos de Uso e Diagrama de Classes), mantém coerência e rastreabilidade do início ao fim.
 </p>
 
-# Conclusão
-O desenvolvimento deste trabalho permitiu especificar o sistema **reservas@UÉvora**, definindo os requisitos necessários para a gestão de reservas de espaços e equipamentos da Universidade de Évora. Ao longo do projeto, foram identificadas e analisadas as principais funcionalidades, os diferentes perfis de utilizadores e as regras de negócio do sistema.
-
-A identificação e resolução das ambiguidades do enunciado permitiu tomar decisões importantes e garantir a coerência entre os requisitos, os diagramas e as descrições dos casos de uso. Desta forma, foi construída uma especificação que servirá de base para uma futura implementação do sistema.
+<h2>Conclusão</h2>
+<p>
+  O desenvolvimento deste trabalho permitiu especificar o sistema <strong>reservas@UÉvora</strong>, definindo os requisitos necessários para a gestão de reservas de espaços e equipamentos da Universidade de Évora. Ao longo do projeto, foram identificadas e analisadas as principais funcionalidades, os diferentes perfis de utilizadores e as regras de negócio do sistema.
+</p>
+<p>
+  A identificação e resolução das ambiguidades do enunciado permitiu tomar decisões importantes e garantir a coerência entre os requisitos, os diagramas e as descrições dos casos de uso. Desta forma, foi construída uma especificação que servirá de base para uma futura implementação do sistema.
+</p>
