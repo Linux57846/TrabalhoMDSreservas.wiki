@@ -6,6 +6,10 @@ O diagrama apresenta as funcionalidades disponiveis para cada perfil, incluindo 
 
 <img width="900" height="450" alt="image" src="https://github.com/user-attachments/assets/03797330-c400-4cea-8ad3-308d85d84818" />
 
+Diagrama actualizado (16/12/2026)
+
+<img width="1435" height="1561" alt="diagramasUserCases" src="https://github.com/user-attachments/assets/c9cd9fe1-e71d-4081-b407-6638e46338bd" />
+
 
 ## Descrição dos atores
 
