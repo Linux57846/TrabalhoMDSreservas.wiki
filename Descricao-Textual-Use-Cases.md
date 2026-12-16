@@ -136,17 +136,17 @@ Cada descrição textual aqui é composta por:
 
 ---
 
-## UC06 — Cancelar Reservas Não Letivas Conflituantes
+## UC06 — Cancelar Reservas Conflituantes
 
-**Ator Principal:** Sistema (acionado após a aprovação de uma reserva letiva em UC10)
+**Ator Principal:** Sistema (acionado via `<<extend>>` após aprovação em UC10)
 **Atores Secundários:** —
-**Pré-condições:** Estende UC04 — Reservar Atividade Letiva. Uma reserva de atividade letiva (ou de exame em fim de semestre) foi aprovada pelo gestor para um espaço e horário ocupados por reservas não letivas.
+**Pré-condições:** Estende UC10 — Aprovar / Rejeitar Pedidos. Uma reserva de atividade letiva ou de exame (em período de fim de semestre) foi aprovada pelo gestor para um espaço e horário ocupados por reservas de menor prioridade.
 
 **Cenário Principal de Sucesso:**
-1. O sistema identifica todas as reservas não letivas (pendentes ou aprovadas) sobrepostas ao horário da atividade letiva.
-2. O sistema altera automaticamente o estado dessas reservas para Cancelada, registando o motivo "Prioridade letiva".
+1. O sistema identifica todas as reservas conflituantes de menor prioridade sobrepostas ao horário aprovado (reservas não letivas no caso de atividade letiva; restantes reservas e ocorrências recorrentes no caso de exame em fim de semestre).
+2. O sistema altera automaticamente o estado dessas reservas para Cancelada, registando o motivo ("Prioridade letiva" ou "Prioridade de exame").
 3. O sistema executa UC16 — Enviar Notificação para informar os utilizadores afetados.
-4. O sistema liberta o espaço para a atividade letiva e devolve o controlo ao caso de uso base.
+4. O sistema liberta o espaço para a reserva aprovada e devolve o controlo ao caso de uso base.
 
 **Extensões:**
 * — (Fluxo automático interno, acionado apenas quando se verifica colisão).
@@ -173,21 +173,24 @@ Cada descrição textual aqui é composta por:
 
 ---
 
-## UC08 — Cancelar Reserva
+## UC07 — Confirmar Reserva (Check-in)
 
 **Ator Principal:** Utilizador (Aluno, Docente, Funcionário ou Gestor de Departamento)
 **Atores Secundários:** —
-**Pré-condições:** O utilizador possui uma reserva ou requisição de equipamento ativa (nos estados Pendente ou Aprovada) cujo início ainda não ocorreu.
+**Pré-condições:** O utilizador possui uma reserva com estado Aprovada agendada para o próprio dia.
 
 **Cenário Principal de Sucesso:**
-1. O utilizador consulta a lista das suas reservas e requisições ativas e seleciona a que pretende anular.
-2. O sistema valida que faltam pelo menos 24 horas para a hora de início.
-3. O utilizador confirma a intenção de cancelar.
-4. O sistema atualiza o estado para Cancelada, liberta o horário do espaço (ou as unidades de equipamento) e apresenta a confirmação do cancelamento.
+1. O sistema executa UC01 — Controlo de Acesso (Autenticar).
+2. O utilizador acede às suas reservas aprovadas e seleciona a opção de confirmar presença (check-in).
+3. O sistema verifica que o pedido é efetuado dentro da janela de confirmação (entre 45 minutos antes e a hora de início da reserva).
+4. O sistema altera o estado da reserva para Confirmada, mantém o espaço alocado ao utilizador e apresenta a confirmação no ecrã.
 
 **Extensões:**
-* **2a. Faltam menos de 24 horas para o início:**
-  O sistema informa que a antecedência mínima de 24 horas foi ultrapassada, impede o cancelamento e termina o caso de uso.
+* **3a. O pedido é efetuado antes da abertura da janela (mais de 45 minutos antes do início):**
+  O sistema informa a hora a partir da qual pode confirmar e termina o caso de uso.
+* **3b. O utilizador não efetua a confirmação até à hora de início da reserva:**
+  1. O sistema liberta automaticamente o espaço para outros utilizadores, altera o estado da reserva para Não comparência e regista-a no histórico do utilizador.
+  2. Se o utilizador atingir 2 não comparências consecutivas não justificadas, o sistema bloqueia novas reservas durante 30 dias (duplicando o período de bloqueio por cada nova reincidência).
 
 ---
 
